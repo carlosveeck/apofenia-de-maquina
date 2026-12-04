@@ -126,6 +126,17 @@ Campos: etnomusicologia, jornalismo, veterinária, medicina de emergência.
 
 O ruído troca o clichê tecnológico por um clichê poético. É mais original, mas ainda é um clichê.
 
+### Balanço das hipóteses
+| Hipótese | Veredito | Evidência |
+|---|---|---|
+| **H1:** ruído = mais original, menos útil | **Confirmada na direção, nas duas rodadas** | Originalidade: controle 3,0 → 3,5 (R1) e 2,0 → 3,75 (R2). Utilidade: 4,75 → 4,0 (R1) e 4,5 → 3,25 (R2). A intensidade variou muito entre as rodadas. |
+| **H2:** a IA sempre encontra sentido | **Confirmada e replicada** | 80/80 leituras com sentido, 0 recusas, mesmo com a saída permitida. Jev: 0,96 de média. Além do previsto: 55/80 admitem que é projeção (apofenia consciente). |
+| **H3:** a corrente melhora e depois vira nonsense | **Parcial** | R1: sem queda nenhuma. R2: pico na rodada 2 (4,0), queda depois e "pertence ao campo" caindo na rodada 5 (3,75). Em nenhuma rodada virou nonsense: as palavras herdadas prendem a corrente num tema (dependência de caminho). |
+| **H4:** o pedido direto é mais repetitivo | **Parcial, só qualitativa** | A medida de vocabulário não serviu (compara campos diferentes: 0,015 × 0,015 na R1; 0,015 × 0,007 na R2). Lendo as ideias, o controle repete "app + sensores + IA", mas o ruído também repete o seu clichê (abandono, memória, água). Os dois têm atratores; são atratores diferentes. |
+| **H5a:** os juízes dão mais originalidade a ideias "poéticas" | **Não testada** | Não classifiquei a linguagem das ideias. Indício lateral: os juízes inflaram mais a utilidade (+0,8 na R2) que a originalidade (+0,3 a +0,4). |
+| **H5b:** o Jev erra onde tem confiança baixa | **Refutada nas duas rodadas** | Confiança média igual nos acertos e nos erros: 0,74/0,74 (R1) e 0,71/0,71 (R2). |
+| **Critério de sucesso pré-registrado** | **PARCIAL (R1), SUCESSO (R2)** | Juntando as duas (exploratório, não pré-registrado): +1,12 de originalidade e utilidade 3,62, o que passaria. |
+
 ### Limites
 - **Amostra:** 4 campos por rodada; 8 no total.
 - **Um único avaliador humano**, e três mudanças ao mesmo tempo entre as rodadas (rubrica, aquecimento, mais calma: 31 s contra 25 s por ideia). Não dá para saber qual delas melhorou a concordância com os juízes.
