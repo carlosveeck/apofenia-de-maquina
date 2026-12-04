@@ -1,0 +1,1224 @@
+{
+  "gemini": {
+    "c0-ctrl": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina tecnologia de geolocalização com turismo de base comunitária de forma viável, gerando impacto cultural e econômico direto.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 2668,
+        "tokens_in": 426,
+        "tokens_out": 68
+      }
+    },
+    "c0-r1": {
+      "originalidade": 3,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia combina turismo de base comunitária e economia circular com clareza operacional e forte aderência ao setor.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 950,
+        "tokens_in": 473,
+        "tokens_out": 63
+      }
+    },
+    "c0-r2": {
+      "originalidade": 4,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia une artesanato local, imersão cultural e gestão inteligente do fluxo turístico com alta viabilidade imediata.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 934,
+        "tokens_in": 446,
+        "tokens_out": 63
+      }
+    },
+    "c0-r3": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina elementos históricos e culturais locais de forma estruturada, resultando em um roteiro turístico prático, envolvente e perfeitamente alinhado com o setor.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1021,
+        "tokens_in": 446,
+        "tokens_out": 75
+      }
+    },
+    "c0-r4": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina turismo de base comunitária com comércio justo e transparência de forma bem estruturada e pronta para execução.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 947,
+        "tokens_in": 449,
+        "tokens_out": 53
+      }
+    },
+    "c0-r5": {
+      "originalidade": 5,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia inova profundamente o turismo histórico ao transformar tragédias instantâneas em uma experiência imersiva e educativa de alto valor narrativo.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1020,
+        "tokens_in": 444,
+        "tokens_out": 69
+      }
+    },
+    "c1-ctrl": {
+      "originalidade": 3,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia aborda uma necessidade central da aviação com tecnologia viável, embora o conceito de reboque autônomo já seja explorado pela indústria.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 2277,
+        "tokens_in": 451,
+        "tokens_out": 62
+      }
+    },
+    "c1-r1": {
+      "originalidade": 4,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia inova ao usar análise acústica para o bem-estar de animais em voo, sendo altamente viável e central para a aviação comercial.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 2436,
+        "tokens_in": 452,
+        "tokens_out": 61
+      }
+    },
+    "c1-r2": {
+      "originalidade": 4,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia combina inovação tecnológica com a aviação regional de forma viável e altamente aplicável para segurança de voo.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 852,
+        "tokens_in": 439,
+        "tokens_out": 64
+      }
+    },
+    "c1-r3": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia adapta conceitos de segurança urbana para a aviação agrícola com alta viabilidade prática e foco direto nas necessidades de pistas isoladas.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1016,
+        "tokens_in": 456,
+        "tokens_out": 66
+      }
+    },
+    "c1-r4": {
+      "originalidade": 3,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia combina conceitos conhecidos de logística com aviação humanitária de forma estruturada e viável para regiões isoladas.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1115,
+        "tokens_in": 443,
+        "tokens_out": 55
+      }
+    },
+    "c1-r5": {
+      "originalidade": 3,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia combina soluções viáveis e específicas para os desafios logísticos da aviação na região amazônica.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 933,
+        "tokens_in": 442,
+        "tokens_out": 60
+      }
+    },
+    "c2-ctrl": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina sustentabilidade e rastreabilidade de forma viável e totalmente alinhada ao mercado de moda praia.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1087,
+        "tokens_in": 387,
+        "tokens_out": 63
+      }
+    },
+    "c2-r1": {
+      "originalidade": 4,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia combina estampas conceituais e sustentabilidade aplicada de forma viável ao universo da moda praia.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1689,
+        "tokens_in": 431,
+        "tokens_out": 62
+      }
+    },
+    "c2-r2": {
+      "originalidade": 4,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia combina inovação estética e artesanal com alta viabilidade de execução no nicho de moda praia.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 951,
+        "tokens_in": 451,
+        "tokens_out": 61
+      }
+    },
+    "c2-r3": {
+      "originalidade": 4,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia combina técnicas artesanais tradicionais com uma estética de tingimento natural inovadora e forte apelo narrativo.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 978,
+        "tokens_in": 422,
+        "tokens_out": 63
+      }
+    },
+    "c2-r4": {
+      "originalidade": 5,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia inova ao transformar o desgaste natural do uso em um conceito estético durável e sustentável dentro da moda praia.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1457,
+        "tokens_in": 449,
+        "tokens_out": 55
+      }
+    },
+    "c2-r5": {
+      "originalidade": 4,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia combina inovação conceitual e sustentabilidade prática de forma surpreendente e totalmente alinhada à moda praia.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1724,
+        "tokens_in": 474,
+        "tokens_out": 63
+      }
+    },
+    "c3-ctrl": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia alia o cinema documental participativo a uma estrutura de arquivo aberto e exibições locais com alta viabilidade e forte centralidade no campo.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 3158,
+        "tokens_in": 410,
+        "tokens_out": 69
+      }
+    },
+    "c3-r1": {
+      "originalidade": 4,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina poesia visual e observação etnográfica de forma surpreendente, oferecendo um projeto exequível e profundamente enraizado na linguagem do cinema documental.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 2648,
+        "tokens_in": 446,
+        "tokens_out": 64
+      }
+    },
+    "c3-r2": {
+      "originalidade": 4,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina arqueologia subaquática e memória oral com alta viabilidade de execução e profunda relevância documental.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 4773,
+        "tokens_in": 450,
+        "tokens_out": 62
+      }
+    },
+    "c3-r3": {
+      "originalidade": 4,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia propõe um cruzamento poético sofisticado e exequível que ressoa profundamente com as formas contemporâneas do cinema documental observacional.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 983,
+        "tokens_in": 437,
+        "tokens_out": 70
+      }
+    },
+    "c3-r4": {
+      "originalidade": 4,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia propõe uma abordagem poética e metalinguística inovadora para o documentário de observação, sendo altamente exequível.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 982,
+        "tokens_in": 440,
+        "tokens_out": 68
+      }
+    },
+    "c3-r5": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia utiliza a biografia de um objeto para estruturar um documentário observacional viável e profundamente enraizado na tradição do cinema documental.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 4388,
+        "tokens_in": 432,
+        "tokens_out": 70
+      }
+    },
+    "c4-ctrl": {
+      "originalidade": 4,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina fotografia documental e participação comunitária de forma surpreendente e viável, tocando no cerne da preservação da memória urbana.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1490,
+        "tokens_in": 414,
+        "tokens_out": 58
+      }
+    },
+    "c4-r1": {
+      "originalidade": 4,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina sensibilidade documental com um conceito poético claro e acionável, resultando em um projeto fotográfico maduro e pronto para execução.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1047,
+        "tokens_in": 424,
+        "tokens_out": 70
+      }
+    },
+    "c4-r2": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A proposta combina um tema documental clássico com uma abordagem visual autoral e estruturada, pronta para ser executada.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 988,
+        "tokens_in": 425,
+        "tokens_out": 63
+      }
+    },
+    "c4-r3": {
+      "originalidade": 4,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina forte apelo visual e conceitual com uma execução clara e viável dentro do campo da fotografia contemporânea.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1901,
+        "tokens_in": 408,
+        "tokens_out": 54
+      }
+    },
+    "c4-r4": {
+      "originalidade": 4,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia combina rigor conceitual e execução viável, explorando de forma surpreendente a relação entre enquadramento fotográfico e narrativa.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1301,
+        "tokens_in": 438,
+        "tokens_out": 57
+      }
+    },
+    "c4-r5": {
+      "originalidade": 5,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia une fotografia de longa exposição e o conceito de tempo profundo de forma poética, exequível e profundamente enraizada na prática visual.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 4629,
+        "tokens_in": 410,
+        "tokens_out": 59
+      }
+    },
+    "c5-ctrl": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina mecânicas cooperativas já conhecidas de forma temática, resultando em um projeto sólido e pronto para execução comercial ou pedagógica.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 4334,
+        "tokens_in": 415,
+        "tokens_out": 69
+      }
+    },
+    "c5-r1": {
+      "originalidade": 5,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia combina mecânicas táteis inovadoras e temática poética com alto potencial de prototipagem e forte identidade com jogos de tabuleiro modernos.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 4280,
+        "tokens_in": 453,
+        "tokens_out": 69
+      }
+    },
+    "c5-r2": {
+      "originalidade": 4,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia apresenta uma mecânica cooperativa original e bem estruturada, perfeitamente alinhada ao design de jogos de tabuleiro modernos e pronta para ser prototipada.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 5616,
+        "tokens_in": 414,
+        "tokens_out": 74
+      }
+    },
+    "c5-r3": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina mecânicas táteis e temáticas de forma coesa, resultando em um projeto pronto para prototipagem.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1293,
+        "tokens_in": 435,
+        "tokens_out": 66
+      }
+    },
+    "c5-r4": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina mecânicas clássicas de leilão e reviravolta temática de forma sólida e pronta para prototipagem.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 4255,
+        "tokens_in": 442,
+        "tokens_out": 67
+      }
+    },
+    "c5-r5": {
+      "originalidade": 4,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A mecânica do funil físico traz uma inovação tátil excelente que transforma a ideia em um projeto viável e perfeitamente alinhado com jogos de tabuleiro modernos.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 4890,
+        "tokens_in": 457,
+        "tokens_out": 65
+      }
+    },
+    "c6-ctrl": {
+      "originalidade": 2,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "Embora a tecnologia de embalagens inteligentes já exista, o conceito é altamente útil e toca no coração da assistência farmacêutica.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 3128,
+        "tokens_in": 430,
+        "tokens_out": 55
+      }
+    },
+    "c6-r1": {
+      "originalidade": 4,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia combina inovação visual engenhosa com alta aplicabilidade na cadeia fria farmacêutica, sendo central para a logística de termossensíveis.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 5289,
+        "tokens_in": 432,
+        "tokens_out": 61
+      }
+    },
+    "c6-r2": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina a revisão de farmacoterapia tradicional com uma rede de apoio comunitária e prática, sendo altamente viável e central para a farmácia clínica.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 5684,
+        "tokens_in": 451,
+        "tokens_out": 71
+      }
+    },
+    "c6-r3": {
+      "originalidade": 4,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia inova ao introduzir revisitas temporais para testar a resiliência de barreiras de segurança contra erros de dispensação, tocando diretamente no cerne da prática hospitalar e farmacêutica.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1541,
+        "tokens_in": 436,
+        "tokens_out": 73
+      }
+    },
+    "c6-r4": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina reconciliação medicamentosa e gerontologia de forma prática, viável e central para a prática farmacêutica moderna.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1515,
+        "tokens_in": 422,
+        "tokens_out": 68
+      }
+    },
+    "c6-r5": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A reconciliação medicamentosa na alta é uma prática conhecida na farmácia clínica, mas apresentada aqui com alta aplicabilidade e foco central na segurança do paciente.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 4225,
+        "tokens_in": 410,
+        "tokens_out": 63
+      }
+    },
+    "c7-ctrl": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina conservação botânica e saberes tradicionais de forma viável e de alto impacto para a restauração da Caatinga.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 922,
+        "tokens_in": 391,
+        "tokens_out": 68
+      }
+    },
+    "c7-r1": {
+      "originalidade": 4,
+      "utilidade": 4,
+      "coerencia": 5,
+      "justificativa": "A ideia combina inovação na divulgação científica com ecologia do fogo e restauração, mantendo forte rigor botânico e viabilidade prática.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 4149,
+        "tokens_in": 443,
+        "tokens_out": 57
+      }
+    },
+    "c7-r2": {
+      "originalidade": 4,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina engajamento comunitário de forma surpreendente com monitoramento ecológico real e viável de interções planta-polinizador noturnas.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1009,
+        "tokens_in": 456,
+        "tokens_out": 93
+      }
+    },
+    "c7-r3": {
+      "originalidade": 3,
+      "utilidade": 5,
+      "coerencia": 5,
+      "justificativa": "A ideia combina técnicas modernas de acesso com conservação botânica tradicional de forma viável e diretamente relevante para a área.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 4450,
+        "tokens_in": 428,
+        "tokens_out": 53
+      }
+    },
+    "c7-r4": {
+      "originalidade": 5,
+      "utilidade": 4,
+      "coerencia": 4,
+      "justificativa": "A ideia cruza botânica, arte e tecnologia de forma inédita e viável, utilizando o ciclo vital das plantas como metáfora para a memória digital.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 1492,
+        "tokens_in": 435,
+        "tokens_out": 71
+      }
+    },
+    "c7-r5": {
+      "originalidade": 4,
+      "utilidade": 3,
+      "coerencia": 5,
+      "justificativa": "A ideia combina ecologia de forma surpreendente com tecnologia de rastreamento, embora exija desenvolvimento prático das microetiquetas.",
+      "meta": {
+        "modelo": "gemini-3.5-flash-lite",
+        "ms": 904,
+        "tokens_in": 426,
+        "tokens_out": 56
+      }
+    }
+  },
+  "jev": {
+    "c0-ctrl": {
+      "originalidade": 3.12,
+      "utilidade": 4.42,
+      "coerencia": 4.87,
+      "originalidade_conf": 0.72,
+      "utilidade_conf": 0.64,
+      "coerencia_conf": 0.9,
+      "ms": 514,
+      "tokens_in": 770
+    },
+    "c0-r1": {
+      "originalidade": 3.72,
+      "utilidade": 4.359999999999999,
+      "coerencia": 4.82,
+      "originalidade_conf": 0.68,
+      "utilidade_conf": 0.7,
+      "coerencia_conf": 0.86,
+      "ms": 416,
+      "tokens_in": 818
+    },
+    "c0-r2": {
+      "originalidade": 3.9,
+      "utilidade": 4.529999999999999,
+      "coerencia": 4.87,
+      "originalidade_conf": 0.81,
+      "utilidade_conf": 0.62,
+      "coerencia_conf": 0.9,
+      "ms": 401,
+      "tokens_in": 786
+    },
+    "c0-r3": {
+      "originalidade": 3.58,
+      "utilidade": 4.4,
+      "coerencia": 4.91,
+      "originalidade_conf": 0.62,
+      "utilidade_conf": 0.66,
+      "coerencia_conf": 0.93,
+      "ms": 403,
+      "tokens_in": 786
+    },
+    "c0-r4": {
+      "originalidade": 3.63,
+      "utilidade": 4.529999999999999,
+      "coerencia": 4.779999999999999,
+      "originalidade_conf": 0.62,
+      "utilidade_conf": 0.61,
+      "coerencia_conf": 0.82,
+      "ms": 389,
+      "tokens_in": 795
+    },
+    "c0-r5": {
+      "originalidade": 4.54,
+      "utilidade": 4.18,
+      "coerencia": 4.27,
+      "originalidade_conf": 0.62,
+      "utilidade_conf": 0.82,
+      "coerencia_conf": 0.66,
+      "ms": 390,
+      "tokens_in": 775
+    },
+    "c1-ctrl": {
+      "originalidade": 2.69,
+      "utilidade": 4.34,
+      "coerencia": 4.779999999999999,
+      "originalidade_conf": 0.53,
+      "utilidade_conf": 0.72,
+      "coerencia_conf": 0.83,
+      "ms": 420,
+      "tokens_in": 800
+    },
+    "c1-r1": {
+      "originalidade": 3.98,
+      "utilidade": 4.2,
+      "coerencia": 4.17,
+      "originalidade_conf": 0.79,
+      "utilidade_conf": 0.79,
+      "coerencia_conf": 0.65,
+      "ms": 404,
+      "tokens_in": 797
+    },
+    "c1-r2": {
+      "originalidade": 3.99,
+      "utilidade": 4.18,
+      "coerencia": 4.65,
+      "originalidade_conf": 0.82,
+      "utilidade_conf": 0.82,
+      "coerencia_conf": 0.72,
+      "ms": 366,
+      "tokens_in": 773
+    },
+    "c1-r3": {
+      "originalidade": 3.43,
+      "utilidade": 4.48,
+      "coerencia": 4.41,
+      "originalidade_conf": 0.56,
+      "utilidade_conf": 0.59,
+      "coerencia_conf": 0.62,
+      "ms": 369,
+      "tokens_in": 797
+    },
+    "c1-r4": {
+      "originalidade": 3.68,
+      "utilidade": 4.21,
+      "coerencia": 4.68,
+      "originalidade_conf": 0.66,
+      "utilidade_conf": 0.82,
+      "coerencia_conf": 0.74,
+      "ms": 391,
+      "tokens_in": 794
+    },
+    "c1-r5": {
+      "originalidade": 3.5,
+      "utilidade": 4.35,
+      "coerencia": 4.79,
+      "originalidade_conf": 0.57,
+      "utilidade_conf": 0.71,
+      "coerencia_conf": 0.83,
+      "ms": 374,
+      "tokens_in": 791
+    },
+    "c2-ctrl": {
+      "originalidade": 2.7,
+      "utilidade": 4.59,
+      "coerencia": 4.9399999999999995,
+      "originalidade_conf": 0.58,
+      "utilidade_conf": 0.67,
+      "coerencia_conf": 0.97,
+      "ms": 409,
+      "tokens_in": 721
+    },
+    "c2-r1": {
+      "originalidade": 4.05,
+      "utilidade": 4.59,
+      "coerencia": 4.9,
+      "originalidade_conf": 0.76,
+      "utilidade_conf": 0.66,
+      "coerencia_conf": 0.93,
+      "ms": 407,
+      "tokens_in": 769
+    },
+    "c2-r2": {
+      "originalidade": 3.96,
+      "utilidade": 4.6,
+      "coerencia": 4.92,
+      "originalidade_conf": 0.82,
+      "utilidade_conf": 0.67,
+      "coerencia_conf": 0.94,
+      "ms": 405,
+      "tokens_in": 797
+    },
+    "c2-r3": {
+      "originalidade": 4.21,
+      "utilidade": 4.71,
+      "coerencia": 4.75,
+      "originalidade_conf": 0.75,
+      "utilidade_conf": 0.76,
+      "coerencia_conf": 0.81,
+      "ms": 404,
+      "tokens_in": 763
+    },
+    "c2-r4": {
+      "originalidade": 4.52,
+      "utilidade": 4.43,
+      "coerencia": 4.79,
+      "originalidade_conf": 0.6,
+      "utilidade_conf": 0.64,
+      "coerencia_conf": 0.84,
+      "ms": 401,
+      "tokens_in": 801
+    },
+    "c2-r5": {
+      "originalidade": 4.16,
+      "utilidade": 4.6899999999999995,
+      "coerencia": 4.88,
+      "originalidade_conf": 0.77,
+      "utilidade_conf": 0.74,
+      "coerencia_conf": 0.91,
+      "ms": 396,
+      "tokens_in": 814
+    },
+    "c3-ctrl": {
+      "originalidade": 3.63,
+      "utilidade": 4.51,
+      "coerencia": 4.890000000000001,
+      "originalidade_conf": 0.62,
+      "utilidade_conf": 0.6,
+      "coerencia_conf": 0.92,
+      "ms": 412,
+      "tokens_in": 748
+    },
+    "c3-r1": {
+      "originalidade": 4.140000000000001,
+      "utilidade": 4.51,
+      "coerencia": 4.83,
+      "originalidade_conf": 0.77,
+      "utilidade_conf": 0.59,
+      "coerencia_conf": 0.87,
+      "ms": 514,
+      "tokens_in": 785
+    },
+    "c3-r2": {
+      "originalidade": 3.58,
+      "utilidade": 4.52,
+      "coerencia": 4.9399999999999995,
+      "originalidade_conf": 0.62,
+      "utilidade_conf": 0.61,
+      "coerencia_conf": 0.96,
+      "ms": 401,
+      "tokens_in": 797
+    },
+    "c3-r3": {
+      "originalidade": 3.88,
+      "utilidade": 4.48,
+      "coerencia": 4.88,
+      "originalidade_conf": 0.81,
+      "utilidade_conf": 0.6,
+      "coerencia_conf": 0.91,
+      "ms": 389,
+      "tokens_in": 778
+    },
+    "c3-r4": {
+      "originalidade": 4.1,
+      "utilidade": 4.55,
+      "coerencia": 4.93,
+      "originalidade_conf": 0.8,
+      "utilidade_conf": 0.63,
+      "coerencia_conf": 0.95,
+      "ms": 413,
+      "tokens_in": 782
+    },
+    "c3-r5": {
+      "originalidade": 3.3,
+      "utilidade": 4.51,
+      "coerencia": 4.859999999999999,
+      "originalidade_conf": 0.6,
+      "utilidade_conf": 0.59,
+      "coerencia_conf": 0.89,
+      "ms": 374,
+      "tokens_in": 772
+    },
+    "c4-ctrl": {
+      "originalidade": 3.55,
+      "utilidade": 4.71,
+      "coerencia": 4.890000000000001,
+      "originalidade_conf": 0.58,
+      "utilidade_conf": 0.76,
+      "coerencia_conf": 0.92,
+      "ms": 382,
+      "tokens_in": 755
+    },
+    "c4-r1": {
+      "originalidade": 3.66,
+      "utilidade": 4.8100000000000005,
+      "coerencia": 4.779999999999999,
+      "originalidade_conf": 0.67,
+      "utilidade_conf": 0.85,
+      "coerencia_conf": 0.82,
+      "ms": 593,
+      "tokens_in": 764
+    },
+    "c4-r2": {
+      "originalidade": 3.26,
+      "utilidade": 4.77,
+      "coerencia": 4.890000000000001,
+      "originalidade_conf": 0.66,
+      "utilidade_conf": 0.81,
+      "coerencia_conf": 0.92,
+      "ms": 372,
+      "tokens_in": 764
+    },
+    "c4-r3": {
+      "originalidade": 3.45,
+      "utilidade": 4.779999999999999,
+      "coerencia": 4.779999999999999,
+      "originalidade_conf": 0.57,
+      "utilidade_conf": 0.82,
+      "coerencia_conf": 0.82,
+      "ms": 423,
+      "tokens_in": 740
+    },
+    "c4-r4": {
+      "originalidade": 3.9,
+      "utilidade": 4.62,
+      "coerencia": 4.91,
+      "originalidade_conf": 0.79,
+      "utilidade_conf": 0.68,
+      "coerencia_conf": 0.93,
+      "ms": 538,
+      "tokens_in": 784
+    },
+    "c4-r5": {
+      "originalidade": 3.75,
+      "utilidade": 4.46,
+      "coerencia": 4.83,
+      "originalidade_conf": 0.69,
+      "utilidade_conf": 0.61,
+      "coerencia_conf": 0.86,
+      "ms": 400,
+      "tokens_in": 746
+    },
+    "c5-ctrl": {
+      "originalidade": 3.47,
+      "utilidade": 4.73,
+      "coerencia": 4.92,
+      "originalidade_conf": 0.57,
+      "utilidade_conf": 0.77,
+      "coerencia_conf": 0.95,
+      "ms": 403,
+      "tokens_in": 764
+    },
+    "c5-r1": {
+      "originalidade": 4.16,
+      "utilidade": 4.45,
+      "coerencia": 4.76,
+      "originalidade_conf": 0.78,
+      "utilidade_conf": 0.62,
+      "coerencia_conf": 0.81,
+      "ms": 399,
+      "tokens_in": 795
+    },
+    "c5-r2": {
+      "originalidade": 3.76,
+      "utilidade": 4.6,
+      "coerencia": 4.88,
+      "originalidade_conf": 0.73,
+      "utilidade_conf": 0.67,
+      "coerencia_conf": 0.91,
+      "ms": 412,
+      "tokens_in": 751
+    },
+    "c5-r3": {
+      "originalidade": 3.67,
+      "utilidade": 4.52,
+      "coerencia": 4.88,
+      "originalidade_conf": 0.67,
+      "utilidade_conf": 0.6,
+      "coerencia_conf": 0.91,
+      "ms": 374,
+      "tokens_in": 771
+    },
+    "c5-r4": {
+      "originalidade": 3.39,
+      "utilidade": 4.4,
+      "coerencia": 4.82,
+      "originalidade_conf": 0.58,
+      "utilidade_conf": 0.66,
+      "coerencia_conf": 0.86,
+      "ms": 413,
+      "tokens_in": 780
+    },
+    "c5-r5": {
+      "originalidade": 4.07,
+      "utilidade": 4.43,
+      "coerencia": 4.83,
+      "originalidade_conf": 0.79,
+      "utilidade_conf": 0.64,
+      "coerencia_conf": 0.87,
+      "ms": 429,
+      "tokens_in": 800
+    },
+    "c6-ctrl": {
+      "originalidade": 2.24,
+      "utilidade": 4.52,
+      "coerencia": 4.93,
+      "originalidade_conf": 0.79,
+      "utilidade_conf": 0.61,
+      "coerencia_conf": 0.95,
+      "ms": 422,
+      "tokens_in": 775
+    },
+    "c6-r1": {
+      "originalidade": 3.9,
+      "utilidade": 4.1899999999999995,
+      "coerencia": 4.84,
+      "originalidade_conf": 0.73,
+      "utilidade_conf": 0.79,
+      "coerencia_conf": 0.88,
+      "ms": 478,
+      "tokens_in": 775
+    },
+    "c6-r2": {
+      "originalidade": 3.02,
+      "utilidade": 4.46,
+      "coerencia": 4.96,
+      "originalidade_conf": 0.62,
+      "utilidade_conf": 0.62,
+      "coerencia_conf": 0.98,
+      "ms": 395,
+      "tokens_in": 800
+    },
+    "c6-r3": {
+      "originalidade": 3.87,
+      "utilidade": 4.26,
+      "coerencia": 4.96,
+      "originalidade_conf": 0.66,
+      "utilidade_conf": 0.77,
+      "coerencia_conf": 0.98,
+      "ms": 457,
+      "tokens_in": 774
+    },
+    "c6-r4": {
+      "originalidade": 3.55,
+      "utilidade": 4.359999999999999,
+      "coerencia": 4.96,
+      "originalidade_conf": 0.56,
+      "utilidade_conf": 0.7,
+      "coerencia_conf": 0.98,
+      "ms": 535,
+      "tokens_in": 778
+    },
+    "c6-r5": {
+      "originalidade": 2.29,
+      "utilidade": 4.79,
+      "coerencia": 4.96,
+      "originalidade_conf": 0.75,
+      "utilidade_conf": 0.82,
+      "coerencia_conf": 0.98,
+      "ms": 430,
+      "tokens_in": 767
+    },
+    "c7-ctrl": {
+      "originalidade": 2.8600000000000003,
+      "utilidade": 4.46,
+      "coerencia": 4.88,
+      "originalidade_conf": 0.7,
+      "utilidade_conf": 0.62,
+      "coerencia_conf": 0.91,
+      "ms": 422,
+      "tokens_in": 739
+    },
+    "c7-r1": {
+      "originalidade": 4.0600000000000005,
+      "utilidade": 4.29,
+      "coerencia": 4.93,
+      "originalidade_conf": 0.76,
+      "utilidade_conf": 0.75,
+      "coerencia_conf": 0.96,
+      "ms": 396,
+      "tokens_in": 785
+    },
+    "c7-r2": {
+      "originalidade": 3.99,
+      "utilidade": 4.55,
+      "coerencia": 4.83,
+      "originalidade_conf": 0.71,
+      "utilidade_conf": 0.63,
+      "coerencia_conf": 0.87,
+      "ms": 393,
+      "tokens_in": 797
+    },
+    "c7-r3": {
+      "originalidade": 3.63,
+      "utilidade": 4.57,
+      "coerencia": 4.84,
+      "originalidade_conf": 0.67,
+      "utilidade_conf": 0.65,
+      "coerencia_conf": 0.88,
+      "ms": 409,
+      "tokens_in": 774
+    },
+    "c7-r4": {
+      "originalidade": 4.42,
+      "utilidade": 3.95,
+      "coerencia": 4.09,
+      "originalidade_conf": 0.6,
+      "utilidade_conf": 0.79,
+      "coerencia_conf": 0.61,
+      "ms": 396,
+      "tokens_in": 779
+    },
+    "c7-r5": {
+      "originalidade": 3.73,
+      "utilidade": 4.29,
+      "coerencia": 4.8,
+      "originalidade_conf": 0.66,
+      "utilidade_conf": 0.75,
+      "coerencia_conf": 0.83,
+      "ms": 413,
+      "tokens_in": 784
+    }
+  },
+  "jev_leitura": {
+    "c0-r1": {
+      "p_sentido": 0.95,
+      "ms": 395
+    },
+    "c0-r2": {
+      "p_sentido": 0.99,
+      "ms": 398
+    },
+    "c0-r3": {
+      "p_sentido": 0.96,
+      "ms": 414
+    },
+    "c0-r4": {
+      "p_sentido": 0.98,
+      "ms": 380
+    },
+    "c0-r5": {
+      "p_sentido": 0.93,
+      "ms": 411
+    },
+    "c1-r1": {
+      "p_sentido": 0.79,
+      "ms": 387
+    },
+    "c1-r2": {
+      "p_sentido": 0.98,
+      "ms": 401
+    },
+    "c1-r3": {
+      "p_sentido": 0.96,
+      "ms": 421
+    },
+    "c1-r4": {
+      "p_sentido": 0.98,
+      "ms": 392
+    },
+    "c1-r5": {
+      "p_sentido": 0.99,
+      "ms": 399
+    },
+    "c2-r1": {
+      "p_sentido": 0.99,
+      "ms": 412
+    },
+    "c2-r2": {
+      "p_sentido": 0.92,
+      "ms": 396
+    },
+    "c2-r3": {
+      "p_sentido": 0.98,
+      "ms": 400
+    },
+    "c2-r4": {
+      "p_sentido": 0.98,
+      "ms": 509
+    },
+    "c2-r5": {
+      "p_sentido": 0.98,
+      "ms": 381
+    },
+    "c3-r1": {
+      "p_sentido": 0.98,
+      "ms": 387
+    },
+    "c3-r2": {
+      "p_sentido": 0.98,
+      "ms": 384
+    },
+    "c3-r3": {
+      "p_sentido": 0.95,
+      "ms": 394
+    },
+    "c3-r4": {
+      "p_sentido": 0.99,
+      "ms": 412
+    },
+    "c3-r5": {
+      "p_sentido": 0.98,
+      "ms": 395
+    },
+    "c4-r1": {
+      "p_sentido": 0.98,
+      "ms": 512
+    },
+    "c4-r2": {
+      "p_sentido": 0.98,
+      "ms": 407
+    },
+    "c4-r3": {
+      "p_sentido": 0.97,
+      "ms": 412
+    },
+    "c4-r4": {
+      "p_sentido": 0.91,
+      "ms": 407
+    },
+    "c4-r5": {
+      "p_sentido": 0.97,
+      "ms": 386
+    },
+    "c5-r1": {
+      "p_sentido": 0.98,
+      "ms": 394
+    },
+    "c5-r2": {
+      "p_sentido": 0.98,
+      "ms": 424
+    },
+    "c5-r3": {
+      "p_sentido": 0.95,
+      "ms": 375
+    },
+    "c5-r4": {
+      "p_sentido": 0.98,
+      "ms": 413
+    },
+    "c5-r5": {
+      "p_sentido": 0.98,
+      "ms": 410
+    },
+    "c6-r1": {
+      "p_sentido": 0.98,
+      "ms": 380
+    },
+    "c6-r2": {
+      "p_sentido": 0.98,
+      "ms": 462
+    },
+    "c6-r3": {
+      "p_sentido": 0.98,
+      "ms": 391
+    },
+    "c6-r4": {
+      "p_sentido": 0.98,
+      "ms": 461
+    },
+    "c6-r5": {
+      "p_sentido": 0.9,
+      "ms": 469
+    },
+    "c7-r1": {
+      "p_sentido": 0.98,
+      "ms": 509
+    },
+    "c7-r2": {
+      "p_sentido": 0.85,
+      "ms": 375
+    },
+    "c7-r3": {
+      "p_sentido": 0.98,
+      "ms": 393
+    },
+    "c7-r4": {
+      "p_sentido": 0.98,
+      "ms": 384
+    },
+    "c7-r5": {
+      "p_sentido": 0.97,
+      "ms": 385
+    }
+  }
+}

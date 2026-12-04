@@ -1,0 +1,11 @@
+# Chaves de API: nunca vão para o Git
+.env
+
+# Execução atual (cada pessoa gera a sua; os resultados publicados estão em rodada1/ e rodada2/)
+/dados/
+/relatorio.md
+/galeria.html
+
+__pycache__/
+*.pyc
+*.tmp

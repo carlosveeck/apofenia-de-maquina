@@ -1,0 +1,1869 @@
+{
+  "semente": 279595,
+  "criado": "2026-12-03 23:38",
+  "rodadas": 5,
+  "gerador": [
+    "claude-sonnet-5-5"
+  ],
+  "correntes": [
+    {
+      "corrente": 0,
+      "campo": "turismo",
+      "humano": true,
+      "ids": [
+        "c0-r1",
+        "c0-r2",
+        "c0-r3",
+        "c0-r4",
+        "c0-r5"
+      ]
+    },
+    {
+      "corrente": 1,
+      "campo": "aviação",
+      "humano": true,
+      "ids": [
+        "c1-r1",
+        "c1-r2",
+        "c1-r3",
+        "c1-r4",
+        "c1-r5"
+      ]
+    },
+    {
+      "corrente": 2,
+      "campo": "moda praia",
+      "humano": true,
+      "ids": [
+        "c2-r1",
+        "c2-r2",
+        "c2-r3",
+        "c2-r4",
+        "c2-r5"
+      ]
+    },
+    {
+      "corrente": 3,
+      "campo": "cinema documental",
+      "humano": true,
+      "ids": [
+        "c3-r1",
+        "c3-r2",
+        "c3-r3",
+        "c3-r4",
+        "c3-r5"
+      ]
+    },
+    {
+      "corrente": 4,
+      "campo": "fotografia",
+      "humano": false,
+      "ids": [
+        "c4-r1",
+        "c4-r2",
+        "c4-r3",
+        "c4-r4",
+        "c4-r5"
+      ]
+    },
+    {
+      "corrente": 5,
+      "campo": "jogos de tabuleiro",
+      "humano": false,
+      "ids": [
+        "c5-r1",
+        "c5-r2",
+        "c5-r3",
+        "c5-r4",
+        "c5-r5"
+      ]
+    },
+    {
+      "corrente": 6,
+      "campo": "farmácia",
+      "humano": false,
+      "ids": [
+        "c6-r1",
+        "c6-r2",
+        "c6-r3",
+        "c6-r4",
+        "c6-r5"
+      ]
+    },
+    {
+      "corrente": 7,
+      "campo": "botânica",
+      "humano": false,
+      "ids": [
+        "c7-r1",
+        "c7-r2",
+        "c7-r3",
+        "c7-r4",
+        "c7-r5"
+      ]
+    }
+  ],
+  "ideias": [
+    {
+      "id": "c0-ctrl",
+      "campo": "turismo",
+      "metodo": "controle",
+      "rodada": 0,
+      "corrente": 0,
+      "humano": true,
+      "titulo": "Rota Sonora do Sertão",
+      "texto": "Criar um circuito turístico de audioguias geolocalizados em aplicativo, que conta histórias, músicas e causos de pequenas cidades do sertão nordestino narrados por moradores locais. A cada ponto do percurso (feiras, igrejas, casas de farinha, oficinas de artesanato), o visitante ouve relatos e trechos de repente, forró e cordel, além de ser direcionado a comércios e hospedagens comunitárias da região. A receita do app e das parcerias é dividida com os narradores e associações locais, valorizando a cultura e distribuindo renda fora dos destinos tradicionais.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3693,
+        "tokens_in": 83,
+        "tokens_out": 233
+      }
+    },
+    {
+      "id": "c0-r1",
+      "campo": "turismo",
+      "metodo": "ruido",
+      "rodada": 1,
+      "corrente": 0,
+      "humano": true,
+      "palavras": [
+        "parafuso",
+        "embrulho",
+        "âncora",
+        "peixe",
+        "peneira",
+        "caracol"
+      ],
+      "herdadas": [],
+      "novas": [
+        "parafuso",
+        "caracol",
+        "peixe",
+        "âncora",
+        "peneira",
+        "embrulho"
+      ],
+      "leitura": "Vejo uma oficina à beira-mar: o parafuso e a âncora são coisas que prendem, o embrulho e a peneira são coisas que guardam ou filtram, e o peixe e o caracol são o que sobra do mar depois de tudo isso. O caracol, com sua casa em espiral, parece até um parafuso vivo, e a peneira, deixando passar uns itens e retendo outros, faz o papel do pescador. Talvez o sentido seja esse: a tensão entre fixar e deixar escapar, entre o que se segura e o que se solta. Mas reconheço que boa parte dessa costura é minha, pois o cérebro adora achar um padrão onde só há sorteio.",
+      "titulo": "Oficina da Maré – Rota de Ofícios Costeiros",
+      "texto": "Uma experiência turística em uma vila de pescadores, em que o visitante passa uma tarde em uma oficina à beira-mar e produz sua própria lembrança: monta uma peça com parafusos e âncoras recicladas de embarcações, tece ou ajusta uma peneira artesanal e embrulha o resultado em papel feito de redes antigas. O roteiro se organiza em torno da tensão entre \"fixar\" e \"deixar escapar\": o grupo acompanha a pesca com redes seletivas, que devolvem ao mar os peixes pequenos, e depois prova pratos preparados com o que foi retido. Parte da renda vai para os artesãos locais e para a manutenção das embarcações, e o caracol em espiral serve de símbolo do projeto, aparecendo na sinalização e nos produtos.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4624,
+        "tokens_in": 358,
+        "tokens_out": 310
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3660,
+        "tokens_in": 159,
+        "tokens_out": 237
+      }
+    },
+    {
+      "id": "c0-r2",
+      "campo": "turismo",
+      "metodo": "ruido",
+      "rodada": 2,
+      "corrente": 0,
+      "humano": true,
+      "palavras": [
+        "oficina",
+        "monta",
+        "beira-mar",
+        "ímã",
+        "órbita",
+        "cristal"
+      ],
+      "herdadas": [
+        "beira-mar",
+        "oficina",
+        "monta"
+      ],
+      "novas": [
+        "órbita",
+        "cristal",
+        "ímã"
+      ],
+      "leitura": "Vejo uma oficina à beira-mar onde alguém monta um relógio ou uma bússola artesanal: um cristal polido faz de lente, um ímã de agulha, e tudo gira numa pequena órbita, como se o artesão tentasse prender um pedaço do movimento das marés. A imagem que fica é a de atração à distância, coisas que se puxam sem se tocar, a lua sobre a água, o ímã sobre o ferro, o artesão sobre a obra. Admito que esse sentido é fabricado por mim, pois as palavras foram sorteadas, mas a mente insiste em costurá-las, e essa costura me pareceu bonita o bastante para contar.",
+      "titulo": "Bússola das Marés",
+      "texto": "Uma oficina-experiência numa vila litorânea onde os visitantes montam, com um artesão local, uma bússola de bolso com agulha magnetizada, cristal polido como tampa e um mostrador gravado com a tábua de marés do lugar. Depois, um roteiro guiado a pé usa a bússola para levá-los a pontos da costa ligados à lua e à água, como poças de maré, salinas e antigos ancoradouros, onde o horário ideal de visita muda a cada dia conforme a maré. A renda sustenta a formação de jovens artesãos e distribui o fluxo de turistas ao longo do dia, aliviando as praias mais concorridas.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3467,
+        "tokens_in": 353,
+        "tokens_out": 246
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3985,
+        "tokens_in": 158,
+        "tokens_out": 232
+      }
+    },
+    {
+      "id": "c0-r3",
+      "campo": "turismo",
+      "metodo": "ruido",
+      "rodada": 3,
+      "corrente": 0,
+      "humano": true,
+      "palavras": [
+        "muralha",
+        "embrulho",
+        "montam",
+        "mapa",
+        "costa",
+        "salinas"
+      ],
+      "herdadas": [
+        "montam",
+        "costa",
+        "salinas"
+      ],
+      "novas": [
+        "mapa",
+        "embrulho",
+        "muralha"
+      ],
+      "leitura": "Vejo uma cena de costa portuguesa: uma muralha antiga de frente para o mar, e, mais abaixo, as salinas brilhando em quadrados de água rasa. Alguns homens montam uma mesa ou uma barraca e desdobram um mapa, enquanto um embrulho, talvez de sal ou algo contrabandeado, passa de mão em mão. A imagem tem um ar de fronteira, de coisas protegidas e coisas que circulam. Mas isso é em grande parte projeção minha, porque \"muralha\", \"costa\" e \"salinas\" puxam naturalmente para a geografia e os outros verbos e objetos se encaixam por conveniência.",
+      "titulo": "Rota das Salinas e Muralhas: Sal, Fronteira e Contrabando",
+      "texto": "Um roteiro guiado de meio dia pela costa portuguesa que liga uma muralha histórica de defesa às salinas vizinhas, contando como o sal foi ao mesmo tempo riqueza protegida e mercadoria de contrabando. Os visitantes recebem um mapa ilustrado em papel e, em paradas ao longo do percurso, participam de uma encenação curta em que desdobram o mapa, identificam pontos de vigilância e \"passam\" embrulhos de sal entre postos, como nas antigas rotas de comércio. O percurso termina com a colheita simbólica de flor de sal e uma degustação com produtores locais, o que garante renda direta à comunidade.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3471,
+        "tokens_in": 351,
+        "tokens_out": 273
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 5053,
+        "tokens_in": 156,
+        "tokens_out": 420
+      }
+    },
+    {
+      "id": "c0-r4",
+      "campo": "turismo",
+      "metodo": "ruido",
+      "rodada": 4,
+      "corrente": 0,
+      "humano": true,
+      "palavras": [
+        "lençol",
+        "simbólica",
+        "mercadoria",
+        "curta",
+        "costura",
+        "esponja"
+      ],
+      "herdadas": [
+        "curta",
+        "simbólica",
+        "mercadoria"
+      ],
+      "novas": [
+        "esponja",
+        "costura",
+        "lençol"
+      ],
+      "leitura": "Vejo uma oficina de costura improvisada: pilhas de lençóis sendo viram mercadoria, com prazos curtos e um pagamento apenas simbólico para quem costura. A esponja entra como o corpo que absorve tudo isso, o cansaço, a pressão e o pouco retorno, até ser espremida e voltar a absorver. Reconheço que o fio que une as palavras é minha projeção, mas a imagem de trabalho precário, doméstico e invisível se formou com bastante naturalidade.",
+      "titulo": "Rota dos Ofícios Invisíveis",
+      "texto": "Um roteiro de turismo de base comunitária em que visitantes conhecem, em bairros populares, oficinas domésticas de costura, bordado e reaproveitamento de tecidos, conduzidos pelas próprias costureiras, que definem o preço, o ritmo e o que será mostrado. Cada visita inclui uma oficina prática e a compra direta de peças com preço justo detalhado (material, horas de trabalho, margem), e as costureiras ficam com pelo menos 80% da receita. Um painel de transparência pública e uma pesquisa de impacto, feita em parceria com uma universidade local, acompanham renda, carga de trabalho e bem-estar das participantes, evitando que o projeto reproduza a precariedade que pretende tornar visível.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4163,
+        "tokens_in": 298,
+        "tokens_out": 285
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4775,
+        "tokens_in": 158,
+        "tokens_out": 420
+      }
+    },
+    {
+      "id": "c0-r5",
+      "campo": "turismo",
+      "metodo": "ruido",
+      "rodada": 5,
+      "corrente": 0,
+      "humano": true,
+      "palavras": [
+        "reproduza",
+        "cinzeiro",
+        "acelerar",
+        "impacto",
+        "líquido",
+        "detalhado"
+      ],
+      "herdadas": [
+        "impacto",
+        "reproduza",
+        "detalhado"
+      ],
+      "novas": [
+        "líquido",
+        "acelerar",
+        "cinzeiro"
+      ],
+      "leitura": "Vejo uma cena de investigação: alguém reproduz em câmera lenta o momento de um acidente, e o cinzeiro, ainda com a bagana acesa, é o único objeto parado no painel enquanto o carro acelera. O impacto vira líquido, vidro, café e óleo escorrendo, e o relatório detalhado tenta fixar em palavras o que durou meio segundo. A imagem que sobra é a de tentar controlar com precisão aquilo que só aconteceu rápido demais.\n\nAdmito que a coerência vem de mim: as palavras ligam bem a um laudo pericial, mas isso é a minha mancha de Rorschach, não algo que estivesse nelas.",
+      "titulo": "Câmera Lenta – Rota dos Meio Segundos",
+      "texto": "Um roteiro guiado em cidades históricas que reconstitui, com instalações, áudio e projeções em câmera lenta, momentos que duraram segundos e mudaram o lugar, como um desabamento, uma enchente-relâmpago ou uma queda de ponte. Em cada parada, o visitante recebe um \"laudo do visitante\", um relatório pericial ilustrado que combina registros oficiais, relatos de testemunhas e lacunas assumidas, mostrando o que se sabe, o que se supõe e o que ninguém conseguiu fixar em palavras. O roteiro funciona como produto de turismo de memória e educação para riscos, e é desenvolvido com defesas civis e historiadores locais.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4177,
+        "tokens_in": 357,
+        "tokens_out": 274
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4409,
+        "tokens_in": 163,
+        "tokens_out": 236
+      }
+    },
+    {
+      "id": "c1-ctrl",
+      "campo": "aviação",
+      "metodo": "controle",
+      "rodada": 0,
+      "corrente": 1,
+      "humano": true,
+      "titulo": "Rebocadores Elétricos Autônomos para Aeronaves em Pátios de Aeroportos",
+      "texto": "Desenvolver uma frota de rebocadores elétricos autônomos que movimentam aeronaves entre o portão de embarque e a cabeceira da pista, com os motores principais desligados. Isso reduziria o consumo de combustível, as emissões e o ruído durante o táxi, que pode representar de 5% a 10% do gasto de combustível em voos curtos. Os veículos usariam sensores, comunicação com a torre de controle e sistemas anticolisão para operar com segurança em pátios movimentados, e o projeto-piloto poderia ser testado em aeroportos de grande tráfego, como Guarulhos ou Brasília.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3425,
+        "tokens_in": 83,
+        "tokens_out": 263
+      }
+    },
+    {
+      "id": "c1-r1",
+      "campo": "aviação",
+      "metodo": "ruido",
+      "rodada": 1,
+      "corrente": 1,
+      "humano": true,
+      "palavras": [
+        "labirinto",
+        "tampa",
+        "coleira",
+        "latido",
+        "xícara",
+        "gaveta"
+      ],
+      "herdadas": [],
+      "novas": [
+        "coleira",
+        "tampa",
+        "latido",
+        "gaveta",
+        "xícara",
+        "labirinto"
+      ],
+      "leitura": "Vejo uma casa onde quase tudo serve para conter ou prender: a gaveta guarda, a tampa fecha, a xícara segura, a coleira limita e o labirinto é o confinamento em escala maior. O latido é o único elemento que escapa, o som que atravessa as paredes e os objetos. Também aparece uma cena mais simples: o cachorro late na cozinha, a coleira está esquecida numa gaveta e a xícara está sem tampa ao lado. Mas isso é a minha pareidolia, porque a lista não tem um sentido próprio, só o que eu projeto nela.",
+      "titulo": "Cabine Aberta – Gestão Acústica de Cargas Vivas",
+      "texto": "Um sistema de monitoramento acústico para porões de carga pressurizados que usa microfones e aprendizado de máquina para detectar latidos, miados e outros sons de animais transportados, funcionando como o \"latido que atravessa as paredes\". O sistema alerta a tripulação sobre estresse ou emergências com os animais, sem exigir abertura do compartimento, e usa sensores nos contêineres, como a tampa, a coleira e a gaveta da leitura, para registrar temperatura, trancamento e movimentação. A proposta nasce da ideia de que, num espaço feito para conter, o som é o único sinal que escapa, e por isso deve ser ouvido como dado de segurança e bem-estar animal.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3645,
+        "tokens_in": 326,
+        "tokens_out": 279
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 5013,
+        "tokens_in": 158,
+        "tokens_out": 437
+      }
+    },
+    {
+      "id": "c1-r2",
+      "campo": "aviação",
+      "metodo": "ruido",
+      "rodada": 2,
+      "corrente": 1,
+      "humano": true,
+      "palavras": [
+        "funcionando",
+        "funil",
+        "assobio",
+        "poeira",
+        "cabine",
+        "emergências"
+      ],
+      "herdadas": [
+        "funcionando",
+        "emergências",
+        "cabine"
+      ],
+      "novas": [
+        "poeira",
+        "funil",
+        "assobio"
+      ],
+      "leitura": "Vejo uma cabine pequena, talvez de uma estação ou de um posto isolado, onde a poeira se acumula nos cantos e um funil de metal pende de um gancho, sem uso. Do lado de fora, o vento faz um assobio fino pelas frestas, e um painel com a luz de \"emergências\" continua funcionando, acesa à toa, esperando uma chamada que nunca vem. A imagem que fica é a de uma vigilância paciente e quase esquecida: um sistema que segue de pé muito depois de ter perdido a plateia.\n\nDito isso, a coerência é toda minha: a mente costura essas palavras numa cena porque está acostumada a isso, e nada nelas obriga essa leitura.",
+      "titulo": "Faróis Dormentes – Rede de Pistas Remotas em Standby",
+      "texto": "Um serviço que transforma pistas de pouso isoladas e esquecidas (fazendas, antigos postos de apoio, áreas de garimpo) em pontos de emergência monitorados, cada um com uma cabine solar pequena contendo um painel de \"emergências\", um sensor de vento e um rádio de baixa potência. Quando um piloto em apuros chama, a cabine acende, transmite as condições da pista (vento, visibilidade, estado do solo) e avisa uma central. Nos períodos sem chamadas, o sistema faz autotestes e envia relatórios de manutenção, mantendo a vigilância paciente mesmo sem ninguém por perto.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3829,
+        "tokens_in": 367,
+        "tokens_out": 262
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4322,
+        "tokens_in": 157,
+        "tokens_out": 246
+      }
+    },
+    {
+      "id": "c1-r3",
+      "campo": "aviação",
+      "metodo": "ruido",
+      "rodada": 3,
+      "corrente": 1,
+      "humano": true,
+      "palavras": [
+        "isoladas",
+        "estado",
+        "tampa",
+        "jardim",
+        "rádio",
+        "incêndio"
+      ],
+      "herdadas": [
+        "estado",
+        "isoladas",
+        "rádio"
+      ],
+      "novas": [
+        "tampa",
+        "jardim",
+        "incêndio"
+      ],
+      "leitura": "Vejo um jardim nos fundos de uma casa, onde um rádio esquecido toca baixinho, e ao longe uma coluna de fumaça de um incêndio que ninguém no bairro parece notar. A tampa de um poço ou de uma lata está no chão, e as casas isoladas, cada uma no seu estado de distração, fazem pensar que o desastre só é percebido quando já virou notícia no próprio rádio. O sentido que aparece é o de uma catástrofe anunciada em meio à rotina, com a vizinhança separada demais para dar o alarme. Mas reconheço que essa história sou eu que projeto: as palavras sorteadas não têm vínculo real entre si.",
+      "titulo": "Alerta Vizinho – rede de alarme entre aeródromos rurais",
+      "texto": "Uma rede de baixo custo para pequenos aeródromos e pistas isoladas, que detecta focos de incêndio próximos por meio de câmeras térmicas e sensores de fumaça e transmite o alerta automaticamente por rádio VHF aeronáutico e por mensagem a todos os pilotos, operadores e moradores num raio de 50 km. Assim, ninguém depende de notar a fumaça por conta própria nem de esperar que o fato vire notícia, o que também ajuda a rotear aeronaves de combate ao fogo e a evitar a rota de pouso e decolagem em meio à fumaça. O projeto-piloto seria testado em aeródromos agrícolas de regiões de cerrado, com estações movidas a energia solar.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4045,
+        "tokens_in": 358,
+        "tokens_out": 293
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3742,
+        "tokens_in": 158,
+        "tokens_out": 237
+      }
+    },
+    {
+      "id": "c1-r4",
+      "campo": "aviação",
+      "metodo": "ruido",
+      "rodada": 4,
+      "corrente": 1,
+      "humano": true,
+      "palavras": [
+        "cometa",
+        "corda",
+        "moradores",
+        "incêndio",
+        "aeronaves",
+        "maré"
+      ],
+      "herdadas": [
+        "incêndio",
+        "moradores",
+        "aeronaves"
+      ],
+      "novas": [
+        "cometa",
+        "corda",
+        "maré"
+      ],
+      "leitura": "Vejo uma vila costeira numa noite em que tudo parece cair do céu ou subir do chão: um cometa risca o alto enquanto, lá embaixo, um incêndio avança e os moradores puxam uma corda, talvez para resgatar alguém ou arrastar barcos, com a maré subindo ao mesmo tempo como um segundo perigo. As aeronaves chegam como a resposta tardia, pequenas luzes que imitam o cometa, só que feitas por mãos humanas. A mancha me sugere a ideia de que o céu e o mar são ambos indiferentes, e a corda é o único elo que as pessoas têm entre si.\n\nReconheço que boa parte disso é o meu gosto por narrativa preenchendo os vazios, porque as palavras não trazem uma cena única por si mesmas.",
+      "titulo": "Corda de Luz, resgate aéreo para vilas costeiras",
+      "texto": "Um serviço de aviação humanitária com drones de carga e aeronaves leves, voltado a vilas costeiras isoladas que enfrentam incêndios, marés extremas e temporais. Cada vila receberia uma estação de pouso e uma rede de balizas luminosas que os moradores acionam em emergências, guiando as aeronaves até o ponto exato do resgate mesmo com fumaça e sem energia elétrica. Os drones levariam cabos de ancoragem, bombas portáteis, coletes e rádios, e os moradores, treinados em simulações anuais, fariam a ponte entre a ajuda aérea e a ação local no chão.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4082,
+        "tokens_in": 401,
+        "tokens_out": 255
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4267,
+        "tokens_in": 158,
+        "tokens_out": 280
+      }
+    },
+    {
+      "id": "c1-r5",
+      "campo": "aviação",
+      "metodo": "ruido",
+      "rodada": 5,
+      "corrente": 1,
+      "humano": true,
+      "palavras": [
+        "moradores",
+        "rádios",
+        "mosaico",
+        "aérea",
+        "fornalha",
+        "remo"
+      ],
+      "herdadas": [
+        "rádios",
+        "moradores",
+        "aérea"
+      ],
+      "novas": [
+        "mosaico",
+        "fornalha",
+        "remo"
+      ],
+      "leitura": "Vejo uma comunidade ribeirinha vista de cima: de uma foto aérea, os telhados dos moradores formam um mosaico, e a fumaça de uma fornalha sobe entre eles. Os rádios ficam ligados o dia inteiro, talvez avisando sobre a cheia, e o remo encostado numa porta lembra que o rio pode virar rua. Reconheço que a cena é minha costura, já que as palavras foram sorteadas, mas \"mosaico\" e \"aérea\" puxam naturalmente o olhar para cima e para o conjunto, enquanto as outras descem ao nível do chão, do calor e do som.",
+      "titulo": "Aeroambulância Ribeirinha com Mapeamento por Drones",
+      "texto": "Um serviço de aviação de baixo custo para comunidades ribeirinhas da Amazônia, que combina drones de mapeamento com hidroaviões leves para resgate e entrega de suprimentos durante as cheias. Antes da temporada de cheia, os drones fazem fotos aéreas dos telhados e das moradias, formando um mosaico atualizado que mostra quais áreas ficam isoladas e onde há locais seguros para pouso na água. O alerta de emergência é transmitido por rádio comunitário, que já fica ligado o dia todo, e cada comunidade tem um ponto de apoio com sinalização visível, como fumaça ou bandeira, para orientar o pouso.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3749,
+        "tokens_in": 340,
+        "tokens_out": 271
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3945,
+        "tokens_in": 158,
+        "tokens_out": 359
+      }
+    },
+    {
+      "id": "c2-ctrl",
+      "campo": "moda praia",
+      "metodo": "controle",
+      "rodada": 0,
+      "corrente": 2,
+      "humano": true,
+      "titulo": "Biquíni Regenerativo de Redes de Pesca",
+      "texto": "Uma linha de moda praia feita com fio de nylon regenerado a partir de redes de pesca abandonadas, recolhidas em parceria com colônias de pescadores do litoral brasileiro. Cada peça traz um QR code que mostra a origem do material, o pescador parceiro e a quantidade de lixo marinho removido. Parte da receita é revertida em renda para as comunidades e em ações de limpeza dos recifes.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 2783,
+        "tokens_in": 84,
+        "tokens_out": 177
+      }
+    },
+    {
+      "id": "c2-r1",
+      "campo": "moda praia",
+      "metodo": "ruido",
+      "rodada": 1,
+      "corrente": 2,
+      "humano": true,
+      "palavras": [
+        "distante",
+        "cipó",
+        "pipa",
+        "grão",
+        "teia",
+        "castelo"
+      ],
+      "herdadas": [],
+      "novas": [
+        "pipa",
+        "teia",
+        "grão",
+        "castelo",
+        "cipó",
+        "distante"
+      ],
+      "leitura": "Vejo um castelo abandonado, visto de longe, com cipós subindo pelas muralhas e teias nos cantos das janelas. Lá no alto, uma pipa presa numa torre parece ser a última lembrança de uma criança que já não mora ali. O grão fica como um detalhe miúdo e quase esquecido: a semente que o vento trouxe, que brota nas frestas e vai devagar devolvendo a pedra à terra. A imagem que resta é a de um tempo passando, em que o que era grande vai sendo tomado pelo que é pequeno e paciente.",
+      "titulo": "Coleção Ruína Viva",
+      "texto": "Uma coleção cápsula de moda praia (biquínis, maiôs e saídas de praia) com estampas feitas a partir de fotografias de muralhas antigas tomadas por cipós, musgo e pequenas sementes brotando nas frestas. Os tecidos são de poliamida reciclada de redes de pesca, e cada peça traz uma pipa bordada e discreta na etiqueta interna, como lembrança de infância. As embalagens são envelopes de papel semente: depois do uso, podem ser plantados, e a embalagem vira uma pequena planta nativa, como a vegetação que devolve a pedra à terra.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3927,
+        "tokens_in": 319,
+        "tokens_out": 235
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3442,
+        "tokens_in": 154,
+        "tokens_out": 197
+      }
+    },
+    {
+      "id": "c2-r2",
+      "campo": "moda praia",
+      "metodo": "ruido",
+      "rodada": 2,
+      "corrente": 2,
+      "humano": true,
+      "palavras": [
+        "tesoura",
+        "coleção",
+        "sabão",
+        "pedra",
+        "redes",
+        "ponte"
+      ],
+      "herdadas": [
+        "redes",
+        "pedra",
+        "coleção"
+      ],
+      "novas": [
+        "sabão",
+        "tesoura",
+        "ponte"
+      ],
+      "leitura": "Vejo duas forças em tensão: o que corta (tesoura) e o que liga (ponte, redes). Duas palavras se encaixam quase sozinhas: \"pedra\" e \"sabão\" formam a pedra-sabão, aquela das esculturas e panelas de Minas Gerais, e \"coleção\" me lembra uma prateleira de peças dessa pedra. A cena que surge é a inauguração de uma ponte, com a fita sendo cortada pela tesoura, diante de uma cidade antiga de artesãos. Admito que boa parte disso é minha mente forçando coerência, porque só \"pedra-sabão\" é uma conexão real, e o resto é projeção.",
+      "titulo": "Coleção Pedra-Sabão, biquínis de corte e ponte",
+      "texto": "Uma coleção cápsula de moda praia inspirada na pedra-sabão mineira, com tons de cinza-esverdeado, estampas que imitam o veio da pedra e fivelas e pingentes esculpidos por artesãos de cidades históricas como Ouro Preto e Mariana. O diferencial é a modelagem: recortes assimétricos (o \"corte da tesoura\") unidos por amarrações em trama de crochê, que funcionam como \"pontes\" entre as peças e permitem ajustar o tamanho do top e da calcinha. O lançamento seria uma \"inauguração\" com corte de fita em uma ponte, e parte da renda iria para uma rede de artesãos locais.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3992,
+        "tokens_in": 352,
+        "tokens_out": 270
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 6386,
+        "tokens_in": 157,
+        "tokens_out": 569
+      }
+    },
+    {
+      "id": "c2-r3",
+      "campo": "moda praia",
+      "metodo": "ruido",
+      "rodada": 3,
+      "corrente": 2,
+      "humano": true,
+      "palavras": [
+        "toalha",
+        "crochê",
+        "esculpidos",
+        "calcinha",
+        "borboleta",
+        "ferrugem"
+      ],
+      "herdadas": [
+        "calcinha",
+        "crochê",
+        "esculpidos"
+      ],
+      "novas": [
+        "ferrugem",
+        "toalha",
+        "borboleta"
+      ],
+      "leitura": "Vejo um varal numa casa antiga, onde uma avó trabalha com as mãos: toalha e calcinha secando, um pano de crochê em forma de borboleta, e ao fundo o portão ou as grades esculpidos, comidos pela ferrugem. Tudo tem a ver com delicadeza feita à mão e com o desgaste do tempo, o macio e frágil ao lado do metal que se desfaz. A borboleta é o ponto de tensão, porque é beleza efêmera, como o crochê que se desfia e o ferro que enferruja devagar.\n\nAdmito que a coerência vem em parte de mim: sou eu que costuro essas peças numa cena doméstica, e o sorteio em si não pedia isso.",
+      "titulo": "Coleção Varal de Ferrugem",
+      "texto": "Uma linha cápsula de biquínis e saídas de praia em crochê artesanal, feita por crocheteiras mais velhas, com motivos de borboleta e detalhes em metal (fivelas e argolas de ferro ou latão) deixados para oxidar. Os tingimentos naturais com ferrugem, que mancham o algodão de forma única, fazem o desgaste do tempo virar estampa. Cada peça vem com uma etiqueta com o nome de quem a criou e um guia de cuidado que trata o desbotar e a oxidação como parte da beleza, não como defeito.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3641,
+        "tokens_in": 370,
+        "tokens_out": 224
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3922,
+        "tokens_in": 163,
+        "tokens_out": 248
+      }
+    },
+    {
+      "id": "c2-r4",
+      "campo": "moda praia",
+      "metodo": "ruido",
+      "rodada": 4,
+      "corrente": 2,
+      "humano": true,
+      "palavras": [
+        "desgaste",
+        "defeito",
+        "mancham",
+        "campainha",
+        "escafandro",
+        "trem"
+      ],
+      "herdadas": [
+        "defeito",
+        "desgaste",
+        "mancham"
+      ],
+      "novas": [
+        "campainha",
+        "escafandro",
+        "trem"
+      ],
+      "leitura": "Vejo uma estação de trem antiga e abandonada, onde alguém aperta uma campainha enferrujada que já não toca, enquanto um escafandro esquecido num canto, manchado pelo tempo, guarda o desgaste de mergulhos que nunca aconteceram. O defeito é de tudo: o trem que não chega, o som que não sai, o corpo preparado para uma profundidade que não existe ali. É a imagem de coisas feitas para uma função que o tempo foi corroendo, esperando um chamado que não vem.\n\nAdmito que a cena é em boa parte minha: a mancha na parede só pede sentido, e eu o costurei com ferrugem e abandono porque \"desgaste\", \"defeito\" e \"mancham\" puxam todos para o mesmo lado.",
+      "titulo": "Coleção Escafandro Esquecido",
+      "texto": "Uma linha de moda praia feita com tecidos que envelhecem de propósito: a lycra recebe pigmentos naturais e tratamentos de oxidação que formam manchas suaves de ferrugem e sal, e cada peça muda de tom conforme o uso com sol, mar e cloro. As modelagens lembram trajes de mergulho antigos, com zíperes de latão, fivelas e recortes estruturados, e cada biquíni ou maiô vem com uma etiqueta-campainha que \"toca\" ao ser pendurada. A proposta é transformar desgaste e defeito em valor estético, incentivando o uso prolongado e o conserto em vez do descarte, com um serviço de reparo gratuito incluído.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4217,
+        "tokens_in": 386,
+        "tokens_out": 270
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4289,
+        "tokens_in": 158,
+        "tokens_out": 264
+      }
+    },
+    {
+      "id": "c2-r5",
+      "campo": "moda praia",
+      "metodo": "ruido",
+      "rodada": 5,
+      "corrente": 2,
+      "humano": true,
+      "palavras": [
+        "escafandro",
+        "veneno",
+        "trajes",
+        "cometa",
+        "conserto",
+        "tropeçar"
+      ],
+      "herdadas": [
+        "conserto",
+        "trajes",
+        "escafandro"
+      ],
+      "novas": [
+        "tropeçar",
+        "cometa",
+        "veneno"
+      ],
+      "leitura": "Vejo um mergulhador ou astronauta, de escafandro, num lugar onde algo deu errado: um cometa passou e deixou um rastro tóxico, e agora ele tenta consertar o que quebrou sem tropeçar, porque o veneno está em toda parte. Os \"trajes\" ficam como a camada frágil entre o corpo e o perigo, e o conserto é o gesto teimoso de seguir cuidando das coisas mesmo quando o ambiente é hostil. Admito que a cena é costurada por mim, já que as palavras não pedem essa história, mas a imagem que sobra é a de alguém muito protegido e ainda assim desajeitado diante de algo enorme.",
+      "titulo": "Escafandro Solar: Linha de Proteção Extrema para Mar e Sol",
+      "texto": "Uma coleção de moda praia que reinterpreta o escafandro como camada frágil e protetora, com maiôs e macacões de manga longa em tecido com proteção UV 50+ e recortes translúcidos que revelam o corpo sem expô-lo ao perigo. As peças são feitas de poliamida regenerada de redes de pesca e plásticos recolhidos do mar, e cada uma vem com um kit de reparo (remendos termocolantes e linha) para o cliente consertar rasgos em vez de descartar. A campanha mostra pessoas desajeitadas, bem protegidas e teimosas, cuidando do que quebrou numa praia suja, e transforma o \"traje\" em convite para remendar o ambiente hostil e as próprias roupas.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4675,
+        "tokens_in": 358,
+        "tokens_out": 297
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3438,
+        "tokens_in": 160,
+        "tokens_out": 236
+      }
+    },
+    {
+      "id": "c3-ctrl",
+      "campo": "cinema documental",
+      "metodo": "controle",
+      "rodada": 0,
+      "corrente": 3,
+      "humano": true,
+      "titulo": "Arquivo de Quintais",
+      "texto": "Um documentário colaborativo em que moradores de bairros periféricos filmam, com celulares e orientação de cineastas, os quintais de suas casas ao longo de um ano, revelando como esses espaços guardam memórias familiares, saberes agrícolas e redes de afeto. O filme final seria montado a partir desse material coletivo, e todo o acervo bruto ficaria disponível em uma plataforma aberta para pesquisadores, escolas e para as próprias comunidades. Cada quintal também ganharia uma curta-metragem individual exibida em sessões de rua no próprio bairro.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3108,
+        "tokens_in": 85,
+        "tokens_out": 222
+      }
+    },
+    {
+      "id": "c3-r1",
+      "campo": "cinema documental",
+      "metodo": "ruido",
+      "rodada": 1,
+      "corrente": 3,
+      "humano": true,
+      "palavras": [
+        "cinzeiro",
+        "retrato",
+        "lodo",
+        "raiz",
+        "âncora",
+        "mergulho"
+      ],
+      "herdadas": [],
+      "novas": [
+        "mergulho",
+        "âncora",
+        "lodo",
+        "raiz",
+        "retrato",
+        "cinzeiro"
+      ],
+      "leitura": "Vejo uma casa à beira de um rio ou lago, abandonada há muito tempo: o cinzeiro cheio sobre uma mesa e o retrato de alguém que ficou na parede, ainda ali enquanto tudo lá fora afunda. Lodo, raiz e âncora puxam tudo para baixo, para aquilo que prende e sustenta ao mesmo tempo, e \"mergulho\" aparece como a decisão de descer até lá. Para mim, a mancha vira uma imagem de luto ou memória: os objetos do que se fumou e se guardou em cima, e embaixo o que não se solta, que só se alcança se alguém aceitar entrar na água turva.",
+      "titulo": "A Casa Debaixo da Água",
+      "texto": "Um documentário de observação sobre uma comunidade ribeirinha cuja casa mais antiga, abandonada após uma cheia, é revisitada ao longo de um ano por seus ex-moradores. Em cada visita, eles escolhem um objeto deixado para trás (um cinzeiro, um retrato na parede) e falam sobre quem partiu, enquanto um mergulhador filma o lodo, as raízes e a âncora no fundo, onde a casa vai sendo tomada pelo rio. O filme alterna a superfície, feita de objetos e relatos, com o fundo, feito de imagens turvas e silêncio, e trata o luto como algo que só se alcança por quem aceita entrar na água.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3631,
+        "tokens_in": 356,
+        "tokens_out": 263
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3742,
+        "tokens_in": 161,
+        "tokens_out": 233
+      }
+    },
+    {
+      "id": "c3-r2",
+      "campo": "cinema documental",
+      "metodo": "ruido",
+      "rodada": 2,
+      "corrente": 3,
+      "humano": true,
+      "palavras": [
+        "fogueira",
+        "mergulhador",
+        "espinho",
+        "objeto",
+        "cinzeiro",
+        "ex-moradores"
+      ],
+      "herdadas": [
+        "objeto",
+        "ex-moradores",
+        "mergulhador"
+      ],
+      "novas": [
+        "fogueira",
+        "cinzeiro",
+        "espinho"
+      ],
+      "leitura": "Vejo um lugar abandonado depois de uma partida: uma casa à beira d'água onde os ex-moradores deixaram um cinzeiro cheio, um objeto esquecido e as cinzas de uma última fogueira no quintal. O mergulhador parece alguém que volta para recuperar o que foi perdido ou afundado, e o espinho é o que fica cravado depois, uma lembrança pequena que continua a doer. O sentido que emerge é o de arqueologia do afeto, o ato de escavar restos para entender quem esteve ali.\n\nAdmito que essa costura é minha: o acaso não pôs nada disso nas palavras, só as peneirei até caberem numa história de perda.",
+      "titulo": "Cinzas na Beira d'Água",
+      "texto": "Um documentário em que um mergulhador e uma equipe de arqueologia subaquática voltam a uma vila ribeirinha abandonada, hoje parcialmente alagada por uma represa, para recuperar objetos deixados pelos antigos moradores, como panelas, cinzeiros, brinquedos e ferramentas. Cada objeto encontrado vira ponto de partida para localizar o ex-morador ou seus descendentes, que são filmados diante da peça e contam a memória que ela guarda, inclusive aquela que ainda dói. O filme não promete reconstituir a vila com exatidão: mostra a reconstrução como um processo parcial e feito em disputa, já que versões divergentes sobre um mesmo objeto ou episódio ficam lado a lado, sem resolução forçada.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4786,
+        "tokens_in": 359,
+        "tokens_out": 294
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 5020,
+        "tokens_in": 166,
+        "tokens_out": 236
+      }
+    },
+    {
+      "id": "c3-r3",
+      "campo": "cinema documental",
+      "metodo": "ruido",
+      "rodada": 3,
+      "corrente": 3,
+      "humano": true,
+      "palavras": [
+        "memória",
+        "ponto",
+        "mergulhador",
+        "processo",
+        "dedal",
+        "âncora"
+      ],
+      "herdadas": [
+        "processo",
+        "mergulhador",
+        "ponto"
+      ],
+      "novas": [
+        "âncora",
+        "dedal",
+        "memória"
+      ],
+      "leitura": "Vejo uma costureira que mergulha na memória: o dedal protege o dedo enquanto o ponto vai sendo dado, devagar, e cada ponto é um pequeno processo de prender o que ameaça se soltar. O mergulhador desce e a âncora o impede de ser levado, como a lembrança que nos segura no fundo para podermos ver o que está lá. Para mim, o conjunto fala de ofícios pacientes de fixar e de alcançar, costurar e mergulhar, como duas maneiras de lidar com aquilo que o tempo quer dissolver.\n\nReconheço que o sentido é, em boa parte, fabricado por mim, e que a ligação entre o dedal e o mergulhador é a mais forçada (o que une os dois é só o formato de \"coisa que protege ou segura\").",
+      "titulo": "Fios de Fundo",
+      "texto": "Um documentário de observação que acompanha uma costureira idosa e um mergulhador de resgate arqueológico, dois ofícios lentos de fixar e de alcançar, enquanto cada um reconstitui uma memória ligada à sua prática: ela remenda a roupa de uma família que perdeu tudo numa enchente, ele recupera objetos de uma vila submersa por uma barragem. A montagem alterna os gestos de costurar e de descer, e os dois personagens reagem aos materiais filmados um do outro, sem apresentar uma relação causal entre as histórias. O filme assume essa ligação como uma construção do olhar, deixando visível a escolha de aproximá-los.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 2949,
+        "tokens_in": 399,
+        "tokens_out": 251
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4031,
+        "tokens_in": 157,
+        "tokens_out": 275
+      }
+    },
+    {
+      "id": "c3-r4",
+      "campo": "cinema documental",
+      "metodo": "ruido",
+      "rodada": 4,
+      "corrente": 3,
+      "humano": true,
+      "palavras": [
+        "peneira",
+        "lanterna",
+        "memória",
+        "documentário",
+        "histórias",
+        "madeira"
+      ],
+      "herdadas": [
+        "histórias",
+        "memória",
+        "documentário"
+      ],
+      "novas": [
+        "peneira",
+        "madeira",
+        "lanterna"
+      ],
+      "leitura": "Vejo uma oficina de carpintaria à noite, iluminada só por uma lanterna, onde um velho peneira serragem enquanto alguém o filma para um documentário. A peneira me parece a imagem central: a memória funciona como ela, deixa passar quase tudo e retém só alguns grãos, que viram histórias. A madeira entra como o material em que o tempo fica gravado, nos anéis do tronco, como um arquivo que não precisa de câmera. Reconheço que parte disso é eu costurando as palavras, mas a ligação entre peneira e memória surgiu quase sozinha.",
+      "titulo": "A Peneira",
+      "texto": "Um documentário de observação sobre um velho carpinteiro que, ao longo de um ano, recebe em sua oficina pessoas da comunidade com objetos de madeira herdados (uma mesa, uma porta, um berço). Enquanto peneira serragem à luz de lanterna, ele conta o que lembra de cada peça, e o filme só retém os relatos que sobrevivem a essa \"peneira\" de memória, confrontando-os com os anéis do tronco, que registram o tempo sem depender de narrador. A fotografia é feita apenas com luz de lanterna e a câmera aparece em cena como parte do ofício, assumindo que filmar também é selecionar o que passa e o que fica.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3625,
+        "tokens_in": 328,
+        "tokens_out": 251
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4276,
+        "tokens_in": 157,
+        "tokens_out": 372
+      }
+    },
+    {
+      "id": "c3-r5",
+      "campo": "cinema documental",
+      "metodo": "ruido",
+      "rodada": 5,
+      "corrente": 3,
+      "humano": true,
+      "palavras": [
+        "feita",
+        "madeira",
+        "corda",
+        "oco",
+        "ondular",
+        "tempo"
+      ],
+      "herdadas": [
+        "madeira",
+        "feita",
+        "tempo"
+      ],
+      "novas": [
+        "oco",
+        "ondular",
+        "corda"
+      ],
+      "leitura": "Vejo um instrumento de corda, talvez uma viola caipira, **feita** à mão de **madeira**, com o corpo **oco** que faz a **corda** vibrar. O som se espalha em ondas que **ondulam** pelo ar, e o **tempo** aparece como o ritmo da música e também como o desgaste da madeira, que guarda as marcas de quem a tocou. Reconheço que boa parte disso é projeção minha, porque quase todas as palavras apontam para a materialidade do objeto, e \"ondular\" e \"tempo\" é que dão a ele movimento.",
+      "titulo": "A Viola e as Marcas do Tempo",
+      "texto": "Um documentário de observação que acompanha uma única viola caipira feita à mão ao longo de sua vida, desde o artesão que escolhe a madeira e entalha o corpo oco até os diferentes músicos que a tocaram e deixaram desgaste e marcas no instrumento. A câmera privilegia a materialidade do objeto, com closes na madeira, nas cordas e no som que ondula pelo ar, e usa o ritmo da música como estrutura de montagem para mostrar o tempo passando. Cada encontro com um dono ou uma dona revela uma camada de memória, e o filme assume que parte do sentido nasce do olhar de quem projeta histórias sobre o objeto.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3143,
+        "tokens_in": 321,
+        "tokens_out": 259
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4562,
+        "tokens_in": 154,
+        "tokens_out": 346
+      }
+    },
+    {
+      "id": "c4-ctrl",
+      "campo": "fotografia",
+      "metodo": "controle",
+      "rodada": 0,
+      "corrente": 4,
+      "humano": false,
+      "titulo": "Memória de Janelas",
+      "texto": "Um projeto fotográfico participativo em que moradores idosos de um bairro histórico fotografam, da própria janela, a mesma paisagem urbana todos os dias durante um ano, usando câmeras analógicas descartáveis fornecidas pelo projeto. As imagens são reunidas em séries por estação e acompanhadas de áudios curtos em que cada participante conta o que mudou na rua desde a juventude. O resultado é uma exposição ao ar livre, com as fotos coladas nas fachadas do próprio bairro, e um livro que documenta a transformação da cidade pelo olhar de quem a viu mudar.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 2777,
+        "tokens_in": 84,
+        "tokens_out": 231
+      }
+    },
+    {
+      "id": "c4-r1",
+      "campo": "fotografia",
+      "metodo": "ruido",
+      "rodada": 1,
+      "corrente": 4,
+      "humano": false,
+      "palavras": [
+        "gelo",
+        "varal",
+        "campainha",
+        "anzol",
+        "avental",
+        "fóssil"
+      ],
+      "herdadas": [],
+      "novas": [
+        "avental",
+        "gelo",
+        "anzol",
+        "fóssil",
+        "campainha",
+        "varal"
+      ],
+      "leitura": "Vejo uma casa de beira de rio, num dia parado: o avental secando no varal, o anzol esquecido na varanda, a campainha que ninguém toca há anos. O gelo e o fóssil dão a ela uma sensação de tempo suspenso, como se o lugar tivesse sido conservado logo depois que alguém saiu. O fio comum seria a espera: o anzol espera o peixe, a campainha espera a visita, o varal espera a roupa e o fóssil espera há milhões de anos. Reconheço que essa cena é em boa parte projeção minha, porque seis palavras sorteadas sempre se deixam costurar se a gente insistir.",
+      "titulo": "Casas em Espera",
+      "texto": "Um projeto fotográfico documental que percorre casas de beira de rio em comunidades ribeirinhas, registrando objetos que aguardam algo: anzóis largados, roupas no varal, campainhas sem uso, cadeiras voltadas para a água. Cada imagem é feita no mesmo horário, com luz parada e sem presença humana, e vem acompanhada de uma legenda curta escrita pelo morador, dizendo o que aquele objeto espera. O resultado é um livro-fotográfico e uma exposição em que a espera aparece como um traço comum e também como algo diferente em cada casa, sem que o fotógrafo imponha a leitura.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3115,
+        "tokens_in": 347,
+        "tokens_out": 241
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 5542,
+        "tokens_in": 156,
+        "tokens_out": 428
+      }
+    },
+    {
+      "id": "c4-r2",
+      "campo": "fotografia",
+      "metodo": "ruido",
+      "rodada": 2,
+      "corrente": 4,
+      "humano": false,
+      "palavras": [
+        "gigante",
+        "anzóis",
+        "escada",
+        "documental",
+        "cerca",
+        "fotográfico"
+      ],
+      "herdadas": [
+        "documental",
+        "fotográfico",
+        "anzóis"
+      ],
+      "novas": [
+        "cerca",
+        "escada",
+        "gigante"
+      ],
+      "leitura": "Vejo um pescador de uma vila costeira fotografado para um documentário: um homem enorme, quase um gigante, de pé numa escada encostada a uma cerca, pendurando anzóis para secar. A imagem tem cara de ensaio fotográfico em preto e branco, com aquela dignidade silenciosa do trabalho manual. O que me prende é a escala: \"gigante\" e \"anzóis\" juntos sugerem algo grande demais manejando algo pequeno e delicado. A cerca e a escada reforçam isso, como se fossem limites e degraus de um mundo que o registro documental tenta medir.\n\nReconheço que essa coerência é minha, costurada a posteriori; as palavras em si não pedem esse sentido.",
+      "titulo": "Gigantes e Anzóis",
+      "texto": "Um ensaio fotográfico documental em preto e branco sobre pescadores de vilas costeiras brasileiras, retratados em tarefas minuciosas (pendurar anzóis, consertar redes, atar nós), usando escadas e cercas como elementos visuais recorrentes que medem o corpo contra o espaço. Cada retrato é acompanhado por uma fotografia macro, na mesma luz, da ferramenta delicada em suas mãos, criando dípticos que contrastam a escala do homem com a do objeto. O projeto resultaria em um livro de fotografia e uma exposição, com um breve depoimento de cada pescador sobre o ofício.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3617,
+        "tokens_in": 372,
+        "tokens_out": 246
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3882,
+        "tokens_in": 158,
+        "tokens_out": 250
+      }
+    },
+    {
+      "id": "c4-r3",
+      "campo": "fotografia",
+      "metodo": "ruido",
+      "rodada": 3,
+      "corrente": 4,
+      "humano": false,
+      "palavras": [
+        "pena",
+        "branco",
+        "acompanhado",
+        "esquecer",
+        "recorrentes",
+        "pesado"
+      ],
+      "herdadas": [
+        "branco",
+        "recorrentes",
+        "acompanhado"
+      ],
+      "novas": [
+        "esquecer",
+        "pena",
+        "pesado"
+      ],
+      "leitura": "Vejo uma pessoa velha numa sala clara demais, com paredes brancas, escrevendo com uma pena cartas que nunca envia. Ela está acompanhada, mas o que a pesa são lembranças recorrentes, que voltam mesmo quando tenta esquecer. \"Pena\" também vale como dó: o peso de sentir pena de si mesma, ou de alguém que ficou para trás.\n\nTalvez eu esteja forçando a costura, porque palavras sorteadas se deixam arrumar em quase qualquer história. Mas o tom de luto manso é o que me ocorre primeiro.",
+      "titulo": "Cartas que Nunca Seguem",
+      "texto": "Um ensaio fotográfico em uma única sala de paredes brancas e luz excessiva, retratando pessoas idosas enquanto escrevem à mão cartas que não serão enviadas. A luz clara demais e o enquadramento fixo criam uma sensação de exposição e de silêncio, e cada retrato é acompanhado por uma foto em close da carta, com as palavras parcialmente ilegíveis. O projeto se apresenta como um livro de artista com envelopes sem selo, em que o visitante pode ler as imagens, mas jamais o conteúdo completo das cartas.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 2823,
+        "tokens_in": 329,
+        "tokens_out": 223
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3369,
+        "tokens_in": 160,
+        "tokens_out": 207
+      }
+    },
+    {
+      "id": "c4-r4",
+      "campo": "fotografia",
+      "metodo": "ruido",
+      "rodada": 4,
+      "corrente": 4,
+      "humano": false,
+      "palavras": [
+        "enquadramento",
+        "catavento",
+        "relâmpago",
+        "conteúdo",
+        "campainha",
+        "criam"
+      ],
+      "herdadas": [
+        "enquadramento",
+        "conteúdo",
+        "criam"
+      ],
+      "novas": [
+        "catavento",
+        "relâmpago",
+        "campainha"
+      ],
+      "leitura": "Vejo uma casa antes da tempestade: pela moldura da janela (o enquadramento), o catavento gira enlouquecido, um relâmpago risca o céu e a campainha toca, como se alguém chegasse junto com o temporal. Quase todas as palavras são avisos ou recortes: catavento, relâmpago e campainha anunciam algo que vai acontecer, e o enquadramento decide o que entra na cena. \"Criam\", que pode ser \"criar\" ou \"crer\" no passado, sugere que quem estava dentro acreditava (ou inventava) o que havia lá fora. Mas essa história é minha projeção, porque as palavras não têm nenhum vínculo real entre si.",
+      "titulo": "Janela Antes do Temporal",
+      "texto": "Um projeto fotográfico em que 12 pessoas de cidades diferentes fotografam, sempre do mesmo ponto fixo dentro de casa, a mesma janela nos 20 minutos anteriores a uma tempestade, registrando catavento, nuvens, relâmpagos ou quem toca a campainha. Cada série é exposta ao lado de um texto escrito por um desconhecido que viu só as fotos e inventou o que \"criam\" que estava acontecendo lá fora, para mostrar como o enquadramento e a projeção fabricam a história. O resultado seria um livro-fotográfico com as séries, as legendas inventadas e, no final, o relato real de quem fotografou.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 5403,
+        "tokens_in": 358,
+        "tokens_out": 475
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 6281,
+        "tokens_in": 162,
+        "tokens_out": 543
+      }
+    },
+    {
+      "id": "c4-r5",
+      "campo": "fotografia",
+      "metodo": "ruido",
+      "rodada": 5,
+      "corrente": 4,
+      "humano": false,
+      "palavras": [
+        "antigo",
+        "antes",
+        "cometa",
+        "oásis",
+        "mesmo",
+        "exposta"
+      ],
+      "herdadas": [
+        "mesmo",
+        "antes",
+        "exposta"
+      ],
+      "novas": [
+        "antigo",
+        "cometa",
+        "oásis"
+      ],
+      "leitura": "Vejo um deserto à noite: um oásis antigo, exposto ao céu, onde alguém olha um cometa e percebe que ele passa ali como já passou antes, sempre o mesmo. As palavras \"antigo\", \"antes\" e \"mesmo\" falam de tempo que se repete, enquanto \"cometa\" e \"oásis\" são pontos raros de luz e de água, coisas que aparecem e somem. \"Exposta\" fica como a sensação de quem está ali sem abrigo, diante de algo muito maior e mais velho que ela.\n\nReconheço que parte disso é minha projeção, porque o cérebro (e eu também) insiste em costurar sentido onde só há sorteio.",
+      "titulo": "Retorno do Cometa",
+      "texto": "Um projeto fotográfico de longa exposição em oásis e pontos de água no deserto, feito em noites em que passa um cometa ou uma chuva de meteoros recorrente. Cada oásis é fotografado sempre do mesmo enquadramento, com uma pessoa sozinha e exposta ao céu, e o projeto volta aos mesmos lugares a cada retorno do fenômeno, ao longo de anos. A série final junta as imagens em pares ou trípticos, mostrando como o céu se repete enquanto o oásis, a pessoa e a paisagem mudam.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3213,
+        "tokens_in": 355,
+        "tokens_out": 217
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4238,
+        "tokens_in": 157,
+        "tokens_out": 233
+      }
+    },
+    {
+      "id": "c5-ctrl",
+      "campo": "jogos de tabuleiro",
+      "metodo": "controle",
+      "rodada": 0,
+      "corrente": 5,
+      "humano": false,
+      "titulo": "Tabuleiro das Marés",
+      "texto": "Um jogo cooperativo de tabuleiro modular para 2 a 4 jogadores, ambientado em uma vila costeira ameaçada pela elevação do nível do mar. A cada rodada, uma roleta de maré física, que gira de forma levemente imprevisível, determina quais casas do tabuleiro ficam alagadas, obrigando os jogadores a reconstruir, evacuar ou erguer barreiras com recursos limitados. As peças são feitas de madeira certificada e o manual inclui um módulo educativo opcional com dados reais de cidades litorâneas brasileiras, ideal para uso em escolas.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3052,
+        "tokens_in": 90,
+        "tokens_out": 235
+      }
+    },
+    {
+      "id": "c5-r1",
+      "campo": "jogos de tabuleiro",
+      "metodo": "ruido",
+      "rodada": 1,
+      "corrente": 5,
+      "humano": false,
+      "palavras": [
+        "anzol",
+        "distante",
+        "redemoinho",
+        "dobrar",
+        "cebola",
+        "arquivo"
+      ],
+      "herdadas": [],
+      "novas": [
+        "cebola",
+        "anzol",
+        "dobrar",
+        "distante",
+        "arquivo",
+        "redemoinho"
+      ],
+      "leitura": "Vejo uma cozinha de casa de pescador, onde alguém descasca cebola e chora, e esse choro tem menos a ver com a cebola do que com um arquivo de cartas guardado numa gaveta. O anzol e o redemoinho puxam para baixo, para a memória que gira e arrasta, enquanto \"distante\" e \"dobrar\" sugerem o gesto de dobrar uma carta ou uma roupa de alguém que já partiu. No fundo, a mancha me parece falar de saudade: camadas que se descascam, coisas fisgadas do passado e guardadas com cuidado, embora fiquem sempre um pouco fora de alcance.",
+      "titulo": "Maré de Cartas",
+      "texto": "Um jogo de tabuleiro cooperativo para 2 a 4 jogadores, ambientado numa cozinha de pescador, em que cada jogador \"descasca\" camadas de cebola (peças sobrepostas no tabuleiro) para revelar cartas de memória de uma pessoa que partiu. Um redemoinho central, movido por um marcador, vai arrastando as cartas já reveladas para longe, e os jogadores usam anzóis (peões de pesca) para fisgá-las de volta e dobrá-las em envelopes guardados na gaveta do tabuleiro. Vence o grupo que conseguir guardar um número mínimo de memórias antes que o redemoinho leve tudo, embora algumas cartas fiquem sempre fora de alcance, o que faz parte da experiência.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3849,
+        "tokens_in": 353,
+        "tokens_out": 289
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3199,
+        "tokens_in": 160,
+        "tokens_out": 225
+      }
+    },
+    {
+      "id": "c5-r2",
+      "campo": "jogos de tabuleiro",
+      "metodo": "ruido",
+      "rodada": 2,
+      "corrente": 5,
+      "humano": false,
+      "palavras": [
+        "palito",
+        "redemoinho",
+        "cratera",
+        "chuva",
+        "parte",
+        "volta"
+      ],
+      "herdadas": [
+        "volta",
+        "redemoinho",
+        "parte"
+      ],
+      "novas": [
+        "palito",
+        "cratera",
+        "chuva"
+      ],
+      "leitura": "Vejo uma criança num dia de chuva, sentada na calçada, mexendo com um palito na poça até formar um redemoinho. A poça ocupa uma pequena cratera no asfalto, e o movimento circular faz a água girar e voltar sempre ao mesmo ponto. \"Parte\" e \"volta\" me soam como o fundo emocional da cena: o redemoinho é uma coisa que parte e volta ao mesmo tempo, como quem tenta ir embora e fica girando no mesmo lugar. Reconheço que esse sentido veio em boa parte de mim, porque as palavras são soltas e a história é minha projeção.",
+      "titulo": "Redemoinho",
+      "texto": "Jogo de tabuleiro cooperativo para 2 a 4 pessoas, em que o tabuleiro é uma poça circular com trilhas em espiral. Cada jogador tenta levar sua peça até a borda para \"partir\", mas toda ação de avanço também empurra a peça de volta ao centro por uma carta de corrente, e o grupo só vence se todos conseguirem sair antes que a poça seque (o baralho acabe). A mecânica central de partir e voltar ao mesmo tempo obriga a negociar quem avança e quem fica girando para ajudar os outros.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3202,
+        "tokens_in": 345,
+        "tokens_out": 214
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3360,
+        "tokens_in": 156,
+        "tokens_out": 217
+      }
+    },
+    {
+      "id": "c5-r3",
+      "campo": "jogos de tabuleiro",
+      "metodo": "ruido",
+      "rodada": 3,
+      "corrente": 5,
+      "humano": false,
+      "palavras": [
+        "corrente",
+        "catavento",
+        "negociar",
+        "seque",
+        "botão",
+        "coral"
+      ],
+      "herdadas": [
+        "corrente",
+        "seque",
+        "negociar"
+      ],
+      "novas": [
+        "coral",
+        "catavento",
+        "botão"
+      ],
+      "leitura": "Vejo uma feira à beira-mar, com um catavento girando no vento salgado e uma vendedora negociando um colar de coral, com corrente fina e botão de madrepérola no fecho. O \"seque\" entra como o vento que resseca tudo, o sal na pele e o coral deixado ao sol. Há também um fio abstrato: corrente e catavento giram conforme forças que não controlam, enquanto negociar é a tentativa humana de dar direção a isso. Admito que boa parte dessa cena sou eu quem costura, já que \"seque\" e \"botão\" resistem e só entram à força.",
+      "titulo": "Feira dos Ventos",
+      "texto": "Jogo de tabuleiro competitivo para 2 a 4 pessoas, ambientado numa feira à beira-mar, em que cada jogador é um vendedor que negocia colares, conchas e outros produtos de coral. Um catavento central em miniatura, girado fisicamente a cada rodada, define a direção do \"vento\": ele valoriza certas mercadorias, e as peças expostas ao sol (o \"seque\") perdem valor se ficarem paradas por muito tempo. As negociações entre jogadores são a forma de ganhar controle sobre o acaso, e botões de madrepérola funcionam como moeda e marcadores de pontos.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3670,
+        "tokens_in": 330,
+        "tokens_out": 238
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 6213,
+        "tokens_in": 154,
+        "tokens_out": 556
+      }
+    },
+    {
+      "id": "c5-r4",
+      "campo": "jogos de tabuleiro",
+      "metodo": "ruido",
+      "rodada": 4,
+      "corrente": 5,
+      "humano": false,
+      "palavras": [
+        "mercadorias",
+        "martelo",
+        "madrepérola",
+        "outros",
+        "dourado",
+        "terremoto"
+      ],
+      "herdadas": [
+        "madrepérola",
+        "mercadorias",
+        "outros"
+      ],
+      "novas": [
+        "martelo",
+        "terremoto",
+        "dourado"
+      ],
+      "leitura": "Vejo um mercado ou leilão num porto antigo: mercadorias sendo descarregadas, um martelo de leiloeiro batendo, e entre os lotes uma caixa de madrepérola e objetos dourados que brilham mais que o resto. Aí o chão treme, o terremoto interrompe a venda, e o valor de tudo vira outra coisa. \"Outros\" fica como a sobra, aquilo que não foi nomeado nem leiloado, as pessoas ou coisas que ninguém contou.\n\nTalvez a mancha diga algo sobre valor: o que reluz e o que se negocia só vale até o chão se mexer.",
+      "titulo": "Leilão no Porto Instável",
+      "texto": "Um jogo de tabuleiro competitivo em que de 3 a 5 jogadores são mercadores que disputam lotes de mercadorias num porto antigo, com caixas de madrepérola e objetos dourados que valem mais pontos e atraem as maiores apostas. Um baralho de eventos esconde cartas de terremoto que podem surgir a qualquer rodada, interromper o leilão e embaralhar os valores: o que brilhava perde o preço, e os lotes comuns, chamados \"Outros\", que ninguém quis, passam a valer mais. Quem apostou tudo no luxo corre o risco de perder, e quem guardou os \"Outros\" pode ganhar a partida.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3671,
+        "tokens_in": 346,
+        "tokens_out": 255
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3574,
+        "tokens_in": 161,
+        "tokens_out": 218
+      }
+    },
+    {
+      "id": "c5-r5",
+      "campo": "jogos de tabuleiro",
+      "metodo": "ruido",
+      "rodada": 5,
+      "corrente": 5,
+      "humano": false,
+      "palavras": [
+        "partida",
+        "girassol",
+        "borbulhar",
+        "funil",
+        "mercadorias",
+        "terremoto"
+      ],
+      "herdadas": [
+        "terremoto",
+        "mercadorias",
+        "partida"
+      ],
+      "novas": [
+        "borbulhar",
+        "funil",
+        "girassol"
+      ],
+      "leitura": "Vejo um porto ou um mercado à beira de um tremor: um girassol esquecido numa banca de mercadorias, a água borbulhando num funil enquanto o chão começa a estremecer. \"Partida\" fica com duplo sentido, a de quem vai embora e a largada de algo que já não dá para parar. A imagem que sobra é a de coisas comuns e vivas (flor, líquido, comércio) sendo canalizadas, como por um funil, para o instante em que tudo se desloca.\n\nAdmito que essa costura é minha, e o sorteio em si não pede nenhum significado. Mas, se a mancha tem de parecer algo, parece-me uma despedida logo antes de o chão ceder.",
+      "titulo": "Último Dia no Porto",
+      "texto": "Jogo de tabuleiro cooperativo para 2 a 4 jogadores em que cada um é comerciante num mercado portuário que será atingido por um tremor de terra em momento incerto. A cada rodada, os jogadores usam um funil físico para despejar contadores (flores, água, mercadorias) num \"canal\" central, e a ordem em que eles caem define o que podem vender, salvar ou deixar para trás. O tremor é desencadeado por um baralho de \"Partida\" com dois tipos de carta: quem embarca e o abalo que não pode ser interrompido. Vence quem consegue partir com o que tem de mais valioso, e o jogo cria dilemas entre o lucro de hoje e a fuga a tempo.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3931,
+        "tokens_in": 367,
+        "tokens_out": 266
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4293,
+        "tokens_in": 160,
+        "tokens_out": 239
+      }
+    },
+    {
+      "id": "c6-ctrl",
+      "campo": "farmácia",
+      "metodo": "controle",
+      "rodada": 0,
+      "corrente": 6,
+      "humano": false,
+      "titulo": "Embalagem Inteligente com Lembrete de Adesão ao Tratamento",
+      "texto": "Desenvolver blísteres e frascos de medicamentos de uso contínuo com um sensor fino e descartável que detecta quando cada dose é retirada e envia a informação por NFC ou Bluetooth para um aplicativo. Se houver esquecimento de dose, o app emite alertas ao paciente e, com autorização, notifica familiares ou o farmacêutico responsável, que pode fazer um acompanhamento personalizado por mensagem ou consulta. O projeto serviria especialmente para idosos e portadores de doenças crônicas, como hipertensão e diabetes, e geraria dados para avaliar a adesão e reduzir internações evitáveis.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3413,
+        "tokens_in": 84,
+        "tokens_out": 264
+      }
+    },
+    {
+      "id": "c6-r1",
+      "campo": "farmácia",
+      "metodo": "ruido",
+      "rodada": 1,
+      "corrente": 6,
+      "humano": false,
+      "palavras": [
+        "tesoura",
+        "garrafa",
+        "transparente",
+        "ponte",
+        "derreter",
+        "bicicleta"
+      ],
+      "herdadas": [],
+      "novas": [
+        "transparente",
+        "garrafa",
+        "tesoura",
+        "ponte",
+        "bicicleta",
+        "derreter"
+      ],
+      "leitura": "Vejo uma ponte de gelo, transparente como vidro, que alguém atravessa de bicicleta enquanto ela derrete devagar sob as rodas. Na cesta vai uma garrafa, e a tesoura é a única coisa que poderia cortar o tempo, mas ninguém a usa. A cena soa como uma urgência silenciosa: cruzar antes que a passagem desapareça, carregando algo que ainda não foi aberto.\n\nReconheço que o sentido é minha projeção, pois as palavras não pedem essa história. Mas a mancha insistiu nessa direção.",
+      "titulo": "Ponte Fria – Cápsula de Janela Térmica para Medicamentos",
+      "texto": "Uma embalagem de transporte para medicamentos termossensíveis (como insulina e vacinas) com um indicador visual que mostra, em tempo real, quanto tempo resta antes de o produto sair da faixa segura de temperatura. A tampa em gel transparente derrete de forma controlada e revela uma escala de \"tempo restante\", como a ponte de gelo que desaparece sob as rodas. Pensada para entregas por bicicleta ou moto em áreas remotas, ela ajuda o entregador e o farmacêutico a decidir se o medicamento ainda pode ser dispensado ou se precisa ser descartado, sem depender de aparelhos eletrônicos.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3651,
+        "tokens_in": 325,
+        "tokens_out": 268
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3391,
+        "tokens_in": 161,
+        "tokens_out": 203
+      }
+    },
+    {
+      "id": "c6-r2",
+      "campo": "farmácia",
+      "metodo": "ruido",
+      "rodada": 2,
+      "corrente": 6,
+      "humano": false,
+      "palavras": [
+        "esconder",
+        "lima",
+        "bicicleta",
+        "mostra",
+        "quebrar",
+        "ajuda"
+      ],
+      "herdadas": [
+        "mostra",
+        "ajuda",
+        "bicicleta"
+      ],
+      "novas": [
+        "quebrar",
+        "esconder",
+        "lima"
+      ],
+      "leitura": "Vejo uma oficina de garagem: alguém lima uma peça da bicicleta que quebrou, e a ferramenta acaba \"mostrando\" onde estava a falha, que antes ficava escondida sob a ferrugem. Aí vem a ajuda, talvez um vizinho que segura o quadro enquanto a pessoa trabalha. Há também uma leitura mais abstrata: quebrar e esconder são o que fazemos com a vulnerabilidade, e mostrar e pedir ajuda são o que a conserta. A primeira imagem me parece mais nítida, mas a segunda talvez seja o que a \"mancha\" realmente sugere.",
+      "titulo": "Farmácia de Conserto Coletivo",
+      "texto": "Um serviço de farmácia comunitária em que o farmacêutico faz uma \"revisão da caixa de remédios\" na casa ou no balcão: junto com o paciente, lima o que está escondido sob a ferrugem da rotina, como doses puladas, medicamentos vencidos, interações e vergonha de dizer que não consegue seguir o tratamento. Cada paciente indica um \"vizinho de apoio\" (familiar, amigo ou agente de saúde) que recebe orientação para segurar o quadro, lembrando horários, acompanhando efeitos e avisando o farmacêutico quando algo falha. O projeto pode ser avaliado pela adesão ao tratamento e pela redução de erros de medicação em doenças crônicas como hipertensão e diabetes.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4337,
+        "tokens_in": 345,
+        "tokens_out": 288
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3230,
+        "tokens_in": 160,
+        "tokens_out": 223
+      }
+    },
+    {
+      "id": "c6-r3",
+      "campo": "farmácia",
+      "metodo": "ruido",
+      "rodada": 3,
+      "corrente": 6,
+      "humano": false,
+      "palavras": [
+        "girar",
+        "erros",
+        "ferrugem",
+        "amigo",
+        "brilhante",
+        "lembrando"
+      ],
+      "herdadas": [
+        "erros",
+        "amigo",
+        "lembrando"
+      ],
+      "novas": [
+        "ferrugem",
+        "brilhante",
+        "girar"
+      ],
+      "leitura": "Vejo um velho carrossel abandonado: a ferrugem trava o que antes girava, e um amigo, lembrando dos erros de outros tempos, ainda o acha brilhante porque enxerga nele o que ele já foi. A imagem que fica é a de que a memória reluz mais do que o objeto, e de que os erros, como a ferrugem, só aparecem com o tempo. Talvez seja só a minha vontade de achar uma história, mas é isso que a mancha me mostra.",
+      "titulo": "Carrossel de Erros — Registro Vivo de Falhas Farmacêuticas",
+      "texto": "Um sistema para farmácias e hospitais que registra erros e quase-erros de dispensação (troca de medicamentos de nome parecido, dose errada, interação não percebida) e os revisita em intervalos de 3, 6 e 12 meses. Em cada revisita, a equipe avalia se a correção adotada ainda funciona ou se \"enferrujou\", ou seja, se virou rotina automática e voltou a falhar. O sistema também compara a memória da equipe sobre o episódio com os dados registrados, para mostrar onde a lembrança embelezou ou apagou o que realmente aconteceu.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3589,
+        "tokens_in": 289,
+        "tokens_out": 245
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3445,
+        "tokens_in": 159,
+        "tokens_out": 167
+      }
+    },
+    {
+      "id": "c6-r4",
+      "campo": "farmácia",
+      "metodo": "ruido",
+      "rodada": 4,
+      "corrente": 6,
+      "humano": false,
+      "palavras": [
+        "fresta",
+        "atravessar",
+        "revisita",
+        "registrados",
+        "naufragar",
+        "mostrar"
+      ],
+      "herdadas": [
+        "mostrar",
+        "revisita",
+        "registrados"
+      ],
+      "novas": [
+        "atravessar",
+        "naufragar",
+        "fresta"
+      ],
+      "leitura": "Vejo alguém diante de um arquivo de fotografias antigas, tentando entender um naufrágio, talvez de um barco, talvez de uma vida. A fresta é por onde a luz entra no quarto fechado, e \"revisitar\" os registros é a única forma de atravessar o que ficou submerso e mostrar o que antes não dava para ver. A imagem que fica é a de um mergulho lento na memória, em que o que foi registrado só ganha sentido quando alguém volta a olhar.\n\nDito com honestidade: o sentido é todo fabricado por mim, já que a mente costuma costurar narrativa onde há só acaso. Mas a costura saiu fácil, porque várias dessas palavras já carregam uma ideia de passagem e de olhar.",
+      "titulo": "Arquivo Vivo de Receitas",
+      "texto": "Um serviço de farmácia que digitaliza e reorganiza o histórico de medicamentos de pacientes idosos, incluindo receitas antigas, caixas guardadas e anotações em papel, numa linha do tempo visual que o farmacêutico revisita junto com o paciente e a família. Esse mergulho no passado ajuda a identificar duplicidades, interações esquecidas, tratamentos abandonados e reações adversas que nunca foram registradas, trazendo à superfície o que estava submerso. O resultado é um plano de cuidado atualizado, revisado periodicamente, em que cada nova consulta devolve sentido ao que já foi registrado.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3354,
+        "tokens_in": 381,
+        "tokens_out": 249
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3862,
+        "tokens_in": 160,
+        "tokens_out": 259
+      }
+    },
+    {
+      "id": "c6-r5",
+      "campo": "farmácia",
+      "metodo": "ruido",
+      "rodada": 5,
+      "corrente": 6,
+      "humano": false,
+      "palavras": [
+        "atualizado",
+        "trazendo",
+        "leque",
+        "túnel",
+        "trem",
+        "reorganiza"
+      ],
+      "herdadas": [
+        "reorganiza",
+        "trazendo",
+        "atualizado"
+      ],
+      "novas": [
+        "leque",
+        "trem",
+        "túnel"
+      ],
+      "leitura": "Vejo um trem entrando num túnel e, no escuro, o mundo lá fora se reorganizando: quando ele sai do outro lado, a paisagem está atualizada, como se a travessia tivesse trocado a versão do cenário. O leque entra como um gesto pequeno dentro desse vagão, uma mão que abre e fecha e traz um pouco de ar, enquanto o trem vai trazendo o futuro. O que aparece, no fundo, é a ideia de passagem: atravessar um lugar escuro e sair com tudo reordenado.\n\nDito com honestidade, \"leque\" é a peça que menos encaixa, e provavelmente forcei a ligação.",
+      "titulo": "Túnel de Transição: Revisão Farmacêutica na Alta Hospitalar",
+      "texto": "Serviço em que o farmacêutico acompanha o paciente na passagem da internação para casa, momento \"escuro\" em que as prescrições mudam e muitos erros de medicação acontecem. Ele reconcilia a lista de remédios de antes e depois, e entrega um plano atualizado e ilustrado, com horários, trocas e suspensões. O contato continua por telefone nos primeiros 30 dias, para que o paciente saia do outro lado com o tratamento reorganizado e compreendido.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3722,
+        "tokens_in": 351,
+        "tokens_out": 209
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3650,
+        "tokens_in": 159,
+        "tokens_out": 229
+      }
+    },
+    {
+      "id": "c7-ctrl",
+      "campo": "botânica",
+      "metodo": "controle",
+      "rodada": 0,
+      "corrente": 7,
+      "humano": false,
+      "titulo": "Herbário Vivo de Sementes Nativas da Caatinga",
+      "texto": "Criar um banco comunitário de sementes de espécies nativas da Caatinga, gerido por agricultores familiares em parceria com universidades locais. Cada lote seria catalogado com dados de germinação, tolerância à seca e uso tradicional, e disponibilizado em um aplicativo aberto. O projeto apoiaria a restauração de áreas degradadas, preservaria o conhecimento popular e geraria renda com a venda de sementes certificadas.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 2748,
+        "tokens_in": 83,
+        "tokens_out": 189
+      }
+    },
+    {
+      "id": "c7-r1",
+      "campo": "botânica",
+      "metodo": "ruido",
+      "rodada": 1,
+      "corrente": 7,
+      "humano": false,
+      "palavras": [
+        "rastro",
+        "fogueira",
+        "gaiola",
+        "esquecer",
+        "casca",
+        "respirar"
+      ],
+      "herdadas": [],
+      "novas": [
+        "fogueira",
+        "gaiola",
+        "casca",
+        "esquecer",
+        "respirar",
+        "rastro"
+      ],
+      "leitura": "Vejo alguém que saiu de uma gaiola e deixou um rastro, mas está tentando apagá-lo. Na fogueira queima a casca de quem era antes, a pele velha, o que continha. Esquecer parece o preço dessa queima, e respirar é o que sobra no fim, quando só restam brasas e o corpo ainda ali. Sei que boa parte dessa história vem de mim, e não das palavras, mas é a que se formou.",
+      "titulo": "Jardim de Brasas: Plantas que Renascem do Fogo",
+      "texto": "Um jardim botânico experimental dedicado a espécies pirófitas, como certas proteáceas, pinheiros de cones serotinosos e plantas do Cerrado que rebrotam após queimadas. Cada canteiro ficaria numa gaiola de metal aberta, e os visitantes acompanhariam, por trilhas e sensores, a germinação de sementes estimuladas por fumaça e calor, enquanto cascas e folhas velhas viram cinza que nutre o solo. A pesquisa mediria quanto tempo cada espécie leva para se recompor depois do fogo e como o solo guarda a memória da queimada, resultando num guia aberto de restauração ecológica.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4279,
+        "tokens_in": 275,
+        "tokens_out": 267
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4044,
+        "tokens_in": 159,
+        "tokens_out": 301
+      }
+    },
+    {
+      "id": "c7-r2",
+      "campo": "botânica",
+      "metodo": "ruido",
+      "rodada": 2,
+      "corrente": 7,
+      "humano": false,
+      "palavras": [
+        "dedicado",
+        "ursinho",
+        "botânico",
+        "quanto",
+        "vagalume",
+        "mosquito"
+      ],
+      "herdadas": [
+        "botânico",
+        "quanto",
+        "dedicado"
+      ],
+      "novas": [
+        "mosquito",
+        "vagalume",
+        "ursinho"
+      ],
+      "leitura": "Vejo uma noite de verão em que um botânico dedicado, de lanterna na mão, faz seu trabalho no jardim. Ao redor dele, o vagalume pisca e o mosquito zune, os dois atraídos pela mesma luz, e um ursinho de pelúcia esquecido na grama parece ser de alguma criança que o acompanhava. O \"quanto\" é a peça que não encaixa na cena. Soa como a pergunta que a criança faria, \"quanto tempo ainda?\", ou a dele mesmo, medindo quanto de uma vida cabe numa planta.",
+      "titulo": "Lanterna de Verão: Censo Noturno de Plantas e Polinizadores",
+      "texto": "Um projeto de ciência cidadã em que famílias, guiadas por um botânico, passam noites de verão em jardins e parques com lanternas de luz quente, registrando quais plantas florescem à noite e quais insetos, como vagalumes, mariposas e mosquitos, as visitam. A pergunta central, \"quanto tempo ainda?\", vira a medida do estudo: quantas horas cada flor permanece aberta, quanto dura a atividade dos polinizadores e quanto o fim da noite muda com a iluminação artificial. Os dados alimentam um mapa aberto e cada criança \"adota\" uma planta, que acompanha ao longo dos anos junto com seu ursinho de pelúcia, usado como marcador de observação no canteiro.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 4124,
+        "tokens_in": 321,
+        "tokens_out": 294
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3609,
+        "tokens_in": 161,
+        "tokens_out": 200
+      }
+    },
+    {
+      "id": "c7-r3",
+      "campo": "botânica",
+      "metodo": "ruido",
+      "rodada": 3,
+      "corrente": 7,
+      "humano": false,
+      "palavras": [
+        "ainda",
+        "abismo",
+        "moinho",
+        "central",
+        "distante",
+        "censo"
+      ],
+      "herdadas": [
+        "ainda",
+        "central",
+        "censo"
+      ],
+      "novas": [
+        "moinho",
+        "distante",
+        "abismo"
+      ],
+      "leitura": "Vejo um moinho à beira de um abismo, tão distante de tudo que o recenseador da \"central\" levou dias para chegar. Ele bate à porta e descobre que ainda há alguém morando ali, alguém que não consta em nenhum censo. A palavra \"ainda\" fica pairando como o tema da cena: a teimosia de continuar existindo longe do centro, à margem do vazio.\n\nReconheço que a história é minha, montada para ligar as palavras. A mancha em si só oferece o contraste entre centro e periferia, com o abismo no meio.",
+      "titulo": "Censo das Plantas Remanescentes de Borda",
+      "texto": "Um projeto de pesquisa que localiza e cataloga populações isoladas de plantas nativas que sobrevivem em margens extremas, como bordas de penhasco, cânions e fendas rochosas, e que ficam fora dos inventários botânicos oficiais por serem de difícil acesso. Equipes de escalada e drones visitam esses refúgios e registram cada população com foto, coordenadas e amostras de DNA. Com isso se verifica se espécies dadas como extintas ou raras \"ainda\" persistem ali, e os dados alimentam um herbário digital aberto e planos de conservação.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3221,
+        "tokens_in": 311,
+        "tokens_out": 232
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 5370,
+        "tokens_in": 153,
+        "tokens_out": 334
+      }
+    },
+    {
+      "id": "c7-r4",
+      "campo": "botânica",
+      "metodo": "ruido",
+      "rodada": 4,
+      "corrente": 7,
+      "humano": false,
+      "palavras": [
+        "ficam",
+        "digital",
+        "frágil",
+        "sombra",
+        "horizonte",
+        "acesso"
+      ],
+      "herdadas": [
+        "acesso",
+        "digital",
+        "ficam"
+      ],
+      "novas": [
+        "frágil",
+        "horizonte",
+        "sombra"
+      ],
+      "leitura": "Vejo alguém no fim do dia, de pé diante de um horizonte, com o celular na mão e uma barra de sinal que oscila. O acesso ao mundo é frágil, e o que fica de nós é só a sombra digital: rastros, contas, fotos que continuam existindo quando a pessoa já saiu de cena. O verbo \"ficam\" dá o tom de perda, como se perguntasse o que permanece quando a conexão cai. Reconheço que o sentido é em boa parte meu, porque \"digital\" e \"acesso\" puxam as outras palavras para um tema de tecnologia e memória.",
+      "titulo": "Herbário de Sombras Digitais",
+      "texto": "Um projeto de pesquisa e arte que cultiva plantas-testemunho em canteiros ligados a sensores de umidade, luz e conectividade, cada uma associada ao arquivo digital (fotos, contas, mensagens) de uma pessoa que consente em doá-lo. Quando o sinal de internet cai ou a conta deixa de ser acessada, o sistema suspende a irrigação automática e a planta passa a depender só do cuidado humano, tornando visível o que permanece e o que se perde. Ao longo de um ano, os pesquisadores registram como as espécies respondem à interrupção e como os participantes se relacionam com a planta que passou a guardar a memória deles.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3932,
+        "tokens_in": 326,
+        "tokens_out": 256
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 5753,
+        "tokens_in": 157,
+        "tokens_out": 377
+      }
+    },
+    {
+      "id": "c7-r5",
+      "campo": "botânica",
+      "metodo": "ruido",
+      "rodada": 5,
+      "corrente": 7,
+      "humano": false,
+      "palavras": [
+        "cegonha",
+        "invisível",
+        "passa",
+        "ligados",
+        "ondular",
+        "registram"
+      ],
+      "herdadas": [
+        "ligados",
+        "registram",
+        "passa"
+      ],
+      "novas": [
+        "cegonha",
+        "ondular",
+        "invisível"
+      ],
+      "leitura": "Vejo uma cegonha que passa no alto, quase invisível contra o céu, e o ondular das suas asas é registrado por instrumentos ou olhos distantes. \"Ligados\" me puxa para uma ideia de migração: aves rastreadas por sensores, cada batida de asa virando dado, um fio invisível ligando o animal a quem o observa. A imagem que fica é a de algo livre e silencioso sendo, ao mesmo tempo, acompanhado de longe.\n\nReconheço que boa parte disso é minha projeção, já que \"cegonha\" é a única palavra concreta e as outras se penduram nela com facilidade.",
+      "titulo": "Sementes Migrantes: rastreando a dispersão de plantas por aves",
+      "texto": "Um projeto de pesquisa que fixa microetiquetas biodegradáveis em sementes de plantas dispersas por aves (como frutos de embaúba e aroeira) e usa receptores em corredores de migração para registrar por onde elas viajam depois de ingeridas e depositadas. Os dados revelam, quase em tempo real, quais rotas aéreas viram rotas de regeneração florestal, mostrando como uma dispersão silenciosa e invisível acontece à distância. O resultado alimenta mapas públicos que orientam onde plantar, proteger ou restaurar vegetação ao longo dessas rotas.",
+      "meta": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3403,
+        "tokens_in": 338,
+        "tokens_out": 249
+      },
+      "meta_leitura": {
+        "modelo": "claude-sonnet-5-5",
+        "ms": 3832,
+        "tokens_in": 156,
+        "tokens_out": 217
+      }
+    }
+  ],
+  "completo": true
+}
